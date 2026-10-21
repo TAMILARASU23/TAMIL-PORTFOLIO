@@ -1,44 +1,36 @@
-# Tamilarasu S | Professional E-Commerce Executive Portfolio
+# Tamilarasu S (Tamil) | Professional E-Commerce Team Leader Portfolio
 
-A state-of-the-art, high-performance, and responsive single-page portfolio website for **Tamilarasu S (Tamil)**, E-Commerce Executive & Marketplace Operations Specialist.
+A modern, high-performance, and responsive single-page portfolio website for **Tamilarasu S (Tamil)**, E-Commerce Team Leader at Knit Kingdom, Tiruppur & Marketplace Operations Specialist.
 
-## Features
-- **Sleek Glassmorphism Dark Theme**: Obsidian color palette with vibrant neon accent glows (blue, gold, green, purple).
-- **Core Stats Counter**: Counts up automatically when scrolling into view.
-- **Responsive Timelines & Grids**: Beautiful layouts showing marketplace logos, services, career path, academic background, and credentials.
-- **Intersection Observer Animations**: Elements fade in smoothly as you scroll down.
-- **Dual Inquiry System**:
-  1. **Email Notifications**: Form entries submit via AJAX directly to Tamil's inbox using **Web3Forms** (requires a free Access Key).
-  2. **WhatsApp Notifications**: Compiled inquiry data is formatted with markdown and emojis, then sent straight to WhatsApp with one click.
-- **Access Key Activation Assistant**: A built-in modal pops up if the user tries to send an email without setting their Web3Forms Access Key, allowing them to enter it on the fly and save it locally.
+## Key Features & Updates
+- **Complete Resume Synchronization**: Updated with all experience from Knit Kingdom (Team Leader & Listing Admin), Freelance cataloging, and Emerald Jewel Industry India Pvt Ltd.
+- **15 Marketplace Platforms Grid**: Interactive category filters for 13 B2C Platforms (Amazon, Flipkart, Myntra, Nykaa Fashion, Zepto, Shopify, AJIO, Meesho, Snapdeal, Walmart, Noon, Lotus's, iMall) and 2 B2B Platforms (Bob Club, Solv).
+- **Custom AI Automations Suite**:
+  - Meesho Autofill Chrome Extension (Antigravity AI & Cursor AI)
+  - Excel Image Catalog Generator (Python)
+  - Batch Image Compression Tool (Python)
+  - Image to PDF Generator
+  - Automated Image Aligner & Cropper (Aligner.ps1)
+  - Bulk Format Converter
+- **Live Video Demos**: Built-in modal video player showcasing real operational footage (`work-demo-1.mp4`, `work-demo-2.mp4`, `work-demo-3.mp4`).
+- **Freelance Services Section**: 6 dedicated high-impact services for brands and sellers with direct WhatsApp and email inquiry channels.
+- **Resume Center**: Interactive modal with 1-click downloads for both **ATS-Optimized Resume** (`Tamilarasu_S_ATS_Resume.pdf`) and **Comprehensive Professional CV** (`Tamilarasu_S_CV.pdf`).
+- **Ultra-Smooth Hardware-Accelerated Cursor**: Fluid trailing ring with spring lerp, magnetic attraction, click pop physics, and automatic disabling on touch screens.
+- **Top Scroll Progress Indicator**: Real-time progress bar tracking reading position.
+- **Dual Inquiry Channels**:
+  1. **Direct WhatsApp Link**: Instant pre-filled inquiry message generation.
+  2. **AJAX Email Form**: Powered by Web3Forms.
 
 ## Project Structure
-- `index.html`: Semantic markup, Google Fonts (Outfit & Plus Jakarta Sans), FontAwesome icon packs, and the copy content.
-- `style.css`: Clean variables, typography styling, layout systems, timing functions, timeline grids, glass container assets, hover animations, responsive breakpoints.
-- `app.js`: Script for header scroll highlights, menu toggling, section tracking, progressive stats count-up, AJAX submission, modal interaction, and WhatsApp pre-filled text compiles.
+- [index.html](file:///C:/Users/knitk/Downloads/tamil-portfolio%20(2)/tamil-portfolio/index.html) — Semantic HTML5 markup, structured metadata, Google Fonts, and FontAwesome icons.
+- [style.css](file:///C:/Users/knitk/Downloads/tamil-portfolio%20(2)/tamil-portfolio/style.css) — Alvin Detomal Sage Green design system, responsive grids, custom cursor styles, modals, and animation effects.
+- [app.js](file:///C:/Users/knitk/Downloads/tamil-portfolio%20(2)/tamil-portfolio/app.js) — Scroll progress, preloader, hardware cursor loop, category filter tabs, video player modal, resume modal, count-up animation, and form handling.
+- `assets/` — Includes `Tamilarasu_S_ATS_Resume.pdf`, `Tamilarasu_S_CV.pdf`, and visual badges.
+- `videos/` — Screen recordings for automation demos (`work-demo-1.mp4`, `work-demo-2.mp4`, `work-demo-3.mp4`).
 
-## Getting Started
-
-### 1. Run Locally
-To preview the portfolio on your local machine, run a local web server from this directory. For example, if you have Python installed:
+## Local Development
+To run the portfolio locally:
 ```bash
 python -m http.server 8000
 ```
-Then open your browser and navigate to `http://localhost:8000`.
-
-### 2. Set Up Email Notifications
-To start receiving emails from the contact form:
-1. Go to [web3forms.com](https://web3forms.com/).
-2. Submit your email address (`tamilarasusakthi2005@gmail.com`) to generate a free Access Key.
-3. Once you receive the key in your inbox:
-   - Paste it in the interactive setup popup modal when testing locally (it will save to your browser's local storage).
-   - Alternatively, open `index.html` and replace `YOUR_ACCESS_KEY_HERE` at line 484 with your key:
-     ```html
-     <input type="hidden" name="access_key" id="web3FormsKey" value="YOUR_ACTUAL_ACCESS_KEY_HERE">
-     ```
-4. Save the file, and your contact form is fully active!
-
-## Customization
-- **Profile Avatar**: In the Hero section, you can add an image of yourself inside the `.visual-wrapper` div in `index.html`, or replace the tech dashboard visual with your profile photo.
-- **Projects**: Edit the B.Sc. Final Year Project card or add additional items inside the `#projects` section in `index.html`.
-- **Contact Details**: Keep your phone number (`+919487676941`) and email (`tamilarasusakthi2005@gmail.com`) updated. If you change your phone number, make sure to update the WhatsApp handler link inside both `index.html` (line 33) and `app.js` (line 267) to match the new number.
+Open `http://localhost:8000` in your web browser.

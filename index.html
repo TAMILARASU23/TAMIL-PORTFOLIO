@@ -4,32 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tamilarasu S | E-Commerce Executive & Marketplace Operations Specialist</title>
+    <title>Tamilarasu S (Tamil) | E-Commerce Team Leader & Marketplace Specialist</title>
     <meta name="description"
-        content="Professional portfolio of Tamilarasu S, E-Commerce Executive and Marketplace Specialist. Expert in listing accuracy, bulk uploads, inventory systems, and marketplace operations across Amazon, Flipkart, Myntra, Meesho, Shopify, and more. Available for freelance & part-time projects.">
+        content="Professional portfolio of Tamilarasu S, E-Commerce Team Leader and Marketplace Specialist. Administering 15 marketplace platforms (Amazon, Flipkart, Myntra, Nykaa Fashion, Zepto, Shopify, etc.) with 10,000+ bulk SKUs, 100% data accuracy, and custom AI automations.">
     <meta name="keywords"
-        content="E-Commerce Executive, Marketplace Specialist, Amazon Listing, Flipkart Listing, Shopify Expert, Catalog Management, Inventory Specialist, Tiruppur Freelancer, Tamil Nadu E-commerce, Tamilarasu S">
+        content="Tamilarasu S, E-Commerce Team Leader, Marketplace Specialist, Amazon, Flipkart, Myntra, Nykaa Fashion, Zepto, Shopify, Knit Kingdom, Bulk Listing, Catalog Management, AI Automation, Antigravity AI, Cursor AI, Tiruppur, Tamil Nadu">
     <meta name="author" content="Tamilarasu S">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Tamilarasu S | E-Commerce Executive & Marketplace Specialist">
+    <meta property="og:title" content="Tamilarasu S (Tamil) | E-Commerce Team Leader & Marketplace Specialist">
     <meta property="og:description"
-        content="1+ year of experience administering 12+ marketplace seller accounts. Specializing in bulk listings, SKU operations, and inventory control with 100% accuracy.">
-    <meta property="og:image" content="og-image.png">
+        content="E-Commerce Team Leader running 15 marketplace platforms with 10,000+ SKUs, 100% data accuracy, and custom AI automations.">
+    <meta property="og:image" content="assets/og-image.png">
 
-    <!-- Fonts -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Swiper.js CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
@@ -37,29 +34,47 @@
 
 <body>
 
+    <!-- Top Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+    <!-- Opening Intro Preloader Animation -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-text">TAMIL</span><span class="logo-dot">.S</span>
+            </div>
+            <div class="preloader-line"></div>
+            <p class="preloader-subtitle">E-Commerce Team Leader & AI Automation Specialist</p>
+            <div class="preloader-progress-wrap">
+                <div class="preloader-progress-bar" id="preloaderBar"></div>
+            </div>
+            <span class="preloader-number" id="preloaderNumber">0%</span>
+        </div>
+    </div>
+
+    <!-- Ultra-Smooth Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
     <!-- Header Navigation -->
-    <header class="navbar">
+    <header class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="nav-logo">
+            <a href="#home" class="nav-logo">
                 <span class="logo-text">TAMIL</span><span class="logo-dot">.S</span>
             </a>
 
             <nav class="nav-menu" id="navMenu">
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#about" class="nav-link">About</a>
-                <a href="#marketplaces" class="nav-link">Marketplaces</a>
+                <a href="#marketplaces" class="nav-link">Marketplaces <span class="nav-pill">15</span></a>
+                <a href="#automations" class="nav-link">AI Tools</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <div class="nav-socials">
-                    <a href="https://wa.me/qr/UKOIRVT3MRYSN1" target="_blank" class="nav-social-icon"
-                        aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="https://www.linkedin.com/in/tamilarasu-s-087610273" target="_blank" class="nav-social-icon"
-                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://www.instagram.com/_mr__bharani_" target="_blank" class="nav-social-icon"
-                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                </div>
-                <a href="#contact" class="nav-link btn-nav">Contact Me</a>
+                <a href="#projects" class="nav-link">Projects & Edu</a>
+                <button type="button" class="btn-nav-resume" id="btnNavResume">
+                    <i class="fa-solid fa-file-arrow-down"></i> Resume
+                </button>
+                <a href="#contact" class="nav-link btn-nav">Hire Me</a>
             </nav>
 
             <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu">
@@ -76,21 +91,27 @@
         <div class="container hero-container">
             <div class="hero-content">
                 <div class="status-badge">
-                    <span class="pulse-dot"></span> Open to Freelance & Part-time Projects
+                    <span class="pulse-dot"></span> Available for Freelance & Remote Projects
                 </div>
                 <h1 class="hero-title">
-                    Hi, I'm <span class="highlight-blue">Tamil</span><br>
-                    <span class="typed-text">E-Commerce Executive</span>
+                    Hi, I'm <span class="highlight-blue">Tamilarasu S</span> <span class="hero-name-alt">(Tamil)</span><br>
+                    <span class="typed-text">E-Commerce Team Leader</span>
                 </h1>
                 <p class="hero-subtitle">
-                    Marketplace Specialist & AI-Powered Automation Expert — managing 12+ seller accounts across Amazon, Flipkart, Meesho, AJIO, Myntra & Shopify with 9,000+ SKUs and 100% listing accuracy.
+                    Results-driven <strong>E-Commerce Team Leader & Marketplace Specialist</strong> running <strong>15 platforms</strong> (13 B2C + 2 B2B) including Amazon, Flipkart, Myntra, Nykaa Fashion, Zepto, and Shopify. Managing <strong>10,000+ bulk SKUs</strong> with <strong>100% data accuracy</strong> and cutting manual workloads by ~50% through AI automation workflows.
                 </p>
+
+                <!-- Hero Action Buttons -->
                 <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Hire Me</a>
-                    <a href="#projects" class="btn btn-secondary"><i class="fa-solid fa-briefcase"></i> View Projects</a>
+                    <button type="button" class="btn btn-primary" id="btnHeroResume">
+                        <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                    </button>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-paper-plane"></i> Hire Me
+                    </a>
                 </div>
 
-                <!-- Quick Contact Info -->
+                <!-- Quick Contact Info Strip -->
                 <div class="hero-quick-contact">
                     <a href="mailto:tamilarasuofficials@gmail.com" class="quick-link">
                         <i class="fa-regular fa-envelope"></i> tamilarasuofficials@gmail.com
@@ -101,303 +122,679 @@
                     <span class="quick-link">
                         <i class="fa-solid fa-location-dot"></i> Tiruppur, Tamil Nadu – 641605
                     </span>
+                    <a href="https://www.linkedin.com/in/tamilarasu-s-087610273" target="_blank" class="quick-link highlight-link">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
                 </div>
             </div>
 
             <div class="hero-visual">
                 <div class="visual-wrapper">
-                    <!-- Elegant B&W Portrait Visual -->
                     <div class="hero-portrait-glow"></div>
+                    <div class="portrait-orbit-ring"></div>
+
                     <figure class="hero-portrait-frame">
-                        <img src="tamil-profile.png" alt="Tamilarasu S (Tamil) - E-Commerce Specialist"
+                        <img src="tamil-profile.png" alt="Tamilarasu S (Tamil) - E-Commerce Team Leader"
                             class="hero-portrait-img">
                     </figure>
 
-                    <!-- Floating marketplace badges on hero -->
-                    <div class="floating-badge badge-1"><i class="fa-brands fa-amazon text-amazon"></i> Amazon</div>
-                    <div class="floating-badge badge-2"><i class="fa-solid fa-bag-shopping text-shopify"></i> Shopify
+                    <!-- Orbiting Platform Logos Surrounding the Outer Perimeter of Photo -->
+                    <div class="floating-badge badge-b2b">
+                        <i class="fa-solid fa-handshake" style="color: #4f46e5;"></i> Bob Club • Solv (B2B)
                     </div>
-                    <div class="floating-badge badge-3"><i class="fa-solid fa-cart-shopping text-flipkart"></i> Flipkart
+                    <div class="floating-badge badge-amazon">
+                        <i class="fa-brands fa-amazon text-amazon"></i> Amazon & Ads
+                    </div>
+                    <div class="floating-badge badge-flipkart">
+                        <i class="fa-solid fa-cart-shopping text-flipkart"></i> Flipkart
+                    </div>
+                    <div class="floating-badge badge-myntra">
+                        <i class="fa-solid fa-shirt" style="color: #ff3f6c;"></i> Myntra
+                    </div>
+                    <div class="floating-badge badge-nykaa">
+                        <i class="fa-solid fa-gem" style="color: #e80071;"></i> Nykaa Fashion
+                    </div>
+                    <div class="floating-badge badge-zepto">
+                        <i class="fa-solid fa-bolt" style="color: #8b5cf6;"></i> Zepto Q-Com
+                    </div>
+                    <div class="floating-badge badge-shopify">
+                        <i class="fa-brands fa-shopify text-shopify"></i> Shopify
+                    </div>
+                    <div class="floating-badge badge-meesho">
+                        <i class="fa-solid fa-bag-shopping" style="color: #e81a81;"></i> Meesho
+                    </div>
+                    <div class="floating-badge badge-ajio">
+                        <i class="fa-solid fa-vest-patches" style="color: #1b4e9b;"></i> AJIO
+                    </div>
+                    <div class="floating-badge badge-skus">
+                        <i class="fa-solid fa-boxes-stacked text-blue"></i> 10,000+ SKUs
+                    </div>
+                    <div class="floating-badge badge-accuracy">
+                        <i class="fa-solid fa-shield-halved text-green"></i> 100% Accuracy
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Stats & About Section -->
+    <!-- Key Metrics & About Section -->
     <section id="about" class="about-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tagline">Why Choose Me</span>
-                <h2 class="section-title">E-Commerce Specialist & AI Automation Expert</h2>
+                <span class="section-tagline">Why Partner With Me</span>
+                <h2 class="section-title">E-Commerce Leadership & AI Automation</h2>
                 <div class="section-underline"></div>
+                <p class="section-desc">Delivering operational excellence, high-volume bulk cataloging, and automated workflows across top retail channels.</p>
+            </div>
+
+            <!-- 4 Live Animated Stats Cards -->
+            <div class="stats-row">
+                <div class="stat-card">
+                    <div class="stat-icon-wrap bg-blue-glow">
+                        <i class="fa-solid fa-shop"></i>
+                    </div>
+                    <div class="stat-counter-wrap">
+                        <h3 class="stat-number" data-target="15">0</h3>
+                        <span class="stat-suffix">+</span>
+                    </div>
+                    <p class="stat-label">Marketplace Platforms</p>
+                    <span class="stat-sub">13 B2C + 2 B2B Channels</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon-wrap bg-gold-glow">
+                        <i class="fa-solid fa-boxes-stacked"></i>
+                    </div>
+                    <div class="stat-counter-wrap">
+                        <h3 class="stat-number" data-target="10000">0</h3>
+                        <span class="stat-suffix">+</span>
+                    </div>
+                    <p class="stat-label">SKUs Bulk Uploaded</p>
+                    <span class="stat-sub">900+ SKUs / Month Average</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon-wrap bg-green-glow">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div class="stat-counter-wrap">
+                        <h3 class="stat-number-percent" data-target="100">0</h3>
+                        <span class="stat-suffix">%</span>
+                    </div>
+                    <p class="stat-label">Listing & Data Accuracy</p>
+                    <span class="stat-sub">Zero Violation & Strict SOP</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon-wrap bg-purple-glow">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <div class="stat-counter-wrap">
+                        <h3 class="stat-number-percent" data-target="50">0</h3>
+                        <span class="stat-suffix">%</span>
+                    </div>
+                    <p class="stat-label">Manual Effort Slashed</p>
+                    <span class="stat-sub">Engineered via AI Workflows</span>
+                </div>
             </div>
 
             <div class="about-grid">
                 <div class="about-text">
                     <p class="lead-text">
-                        Dynamic E-Commerce Executive with 6+ months of proven experience administering 12+ marketplace seller accounts across leading B2C and B2B platforms including Amazon, Myntra, Flipkart, and Shopify.
+                        Dynamic <strong>E-Commerce Team Leader</strong> with over a year of hands-on mastery directing operations across <strong>15 marketplace platforms</strong> (13 B2C + 2 B2B) at <strong>Knit Kingdom</strong>, Tiruppur.
                     </p>
                     <p>
-                        Currently open to freelance and part-time engagements, offering specialised expertise in bulk catalog management, multi-platform SKU operations (9,000+ SKUs), and AI-powered product image generation using Gemini AI, Claude AI, ChatGPT, Google Flow, and Grok.
+                        In addition to operations management, I leverage cutting-edge AI coding and visual tools (Antigravity AI, Cursor AI, Gemini AI, Claude AI, ChatGPT, Grok, and Adobe Photoshop) to eliminate manual data entry and generate high-impact product imagery.
                     </p>
+
                     <div class="about-highlights">
                         <div class="highlight-item">
-                            <i class="fa-solid fa-shield-halved text-blue"></i>
+                            <i class="fa-solid fa-people-roof text-blue"></i>
                             <div>
-                                <h4>100% Policy Compliance</h4>
-                                <p>Zero listing flags or seller violations across all 12+ active store accounts.</p>
+                                <h4>Team Leadership & Delegation</h4>
+                                <p>Lead daily operations, delegating bulk cataloging, stock sync, and dispute management across 15 platforms.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-shield-halved text-green"></i>
+                            <div>
+                                <h4>100% Policy & SOP Compliance</h4>
+                                <p>Flawless seller account health, zero listing flags, and zero data redundancy across high-volume inventories.</p>
                             </div>
                         </div>
                         <div class="highlight-item">
                             <i class="fa-solid fa-robot text-gold"></i>
                             <div>
-                                <h4>AI-Powered Automation</h4>
-                                <p>Using Gemini AI, Claude AI, ChatGPT & Grok to automate image generation and catalog workflows.</p>
+                                <h4>AI Automation & Vibe Coding</h4>
+                                <p>Engineered Chrome extensions, Python catalog utilities, and batch optimizers that cut turnaround times in half.</p>
                             </div>
                         </div>
                         <div class="highlight-item">
-                            <i class="fa-solid fa-bolt text-blue"></i>
+                            <i class="fa-solid fa-table-cells text-purple"></i>
                             <div>
-                                <h4>Advanced Excel Automation</h4>
-                                <p>Leveraging VLOOKUP, SUMIF, Pivot Tables & macros to slash manual workloads by 40%.</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fa-solid fa-code text-gold"></i>
-                            <div>
-                                <h4>No-Code / Low-Code Tools</h4>
-                                <p>Built Chrome extensions & Python tools using Antigravity AI & Cursor AI assistance.</p>
+                                <h4>Advanced Excel Reporting</h4>
+                                <p>High-level command of VLOOKUP, SUMIF, Pivot Tables, and automated templates reducing reporting time by ~40%.</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="about-stats-grid">
-                    <div class="stat-card">
-                        <div class="stat-icon-wrap bg-blue-glow">
-                            <i class="fa-solid fa-shop"></i>
+                <div class="about-card-banner">
+                    <div class="executive-summary-card">
+                        <div class="exec-card-header">
+                            <span class="exec-badge"><i class="fa-solid fa-award"></i> Core Strengths</span>
+                            <h4>Professional Capabilities</h4>
                         </div>
-                        <h3 class="stat-number" data-target="12">0</h3>
-                        <p class="stat-label">Marketplace Platforms</p>
+                        <ul class="exec-skills-list">
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Multi-Channel Marketplace Store Management (15 Channels)</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Bulk Flat-File Cataloging & Parent-Child Variation Creation</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Inventory Reconciliation & Real-Time Price Parity</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Marketplace Advertising (Amazon Ads & Myntra Ads)</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Adobe Photoshop Product Image Placement & Retouching</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>AI Image Generation & Batch Product Media Processing</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Chrome Extension Development (Autofill & Workflow Tools)</span></li>
+                            <li><i class="fa-solid fa-check-circle"></i> <span>Python Data Scripting & Batch Automation Engines</span></li>
+                        </ul>
+                        <div class="exec-cta-wrap">
+                            <a href="#services" class="btn btn-primary btn-block">Explore Freelance Services</a>
+                        </div>
                     </div>
 
-                    <div class="stat-card">
-                        <div class="stat-icon-wrap bg-gold-glow">
-                            <i class="fa-solid fa-boxes-stacked"></i>
+                    <!-- LinkedIn Connect Showcase Banner -->
+                    <div class="linkedin-showcase-banner">
+                        <div class="linkedin-banner-left">
+                            <div class="linkedin-avatar-wrap">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div class="linkedin-banner-info">
+                                <h4>Connect on LinkedIn</h4>
+                                <p>Tamilarasu S • E-Commerce Team Leader</p>
+                            </div>
                         </div>
-                        <h3 class="stat-number" data-target="9000">0</h3>
-                        <p class="stat-label">SKUs Bulk Uploaded</p>
-                    </div>
-
-                    <div class="stat-card">
-                        <div class="stat-icon-wrap bg-green-glow">
-                            <i class="fa-solid fa-circle-check"></i>
-                        </div>
-                        <h3 class="stat-number-percent" data-target="100">0</h3>
-                        <p class="stat-label">Listing Accuracy</p>
-                    </div>
-
-                    <div class="stat-card">
-                        <div class="stat-icon-wrap bg-purple-glow">
-                            <i class="fa-solid fa-clock-rotate-left"></i>
-                        </div>
-                        <h3 class="stat-number-percent" data-target="40">0</h3>
-                        <p class="stat-label">Manual Work Slashed</p>
+                        <a href="https://www.linkedin.com/in/tamilarasu-s-087610273" target="_blank"
+                            class="btn-linkedin-glow">
+                            <i class="fa-solid fa-user-plus"></i> View Profile
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Marketplaces Section -->
+    <!-- 15 Integrated Marketplaces Section -->
     <section id="marketplaces" class="marketplaces-section">
         <div class="container">
             <div class="section-header">
                 <span class="section-tagline">Integrated Platforms</span>
-                <h2 class="section-title">Marketplaces I Work With</h2>
+                <h2 class="section-title">15 Marketplaces I Manage</h2>
                 <div class="section-underline"></div>
-                <p class="section-desc">Experience in managing cataloging, pricing, shipping templates, and store
-                    settings across diverse retail and business landscapes.</p>
+                <p class="section-desc">Hands-on Product Listing and Daily Store Operations across all 15 platforms, plus PPC Advertising on Amazon, Flipkart, and Myntra.</p>
             </div>
 
-            <div class="marketplaces-grid">
-                <!-- B2C Platforms -->
-                <div class="marketplace-card" style="--accent: #FF9900;">
-                    <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-brands fa-amazon"></i></div>
-                    <h3>Amazon</h3>
-                    <p class="mp-type">B2C Retailer</p>
-                    <ul class="mp-details">
-                        <li>FBA & MFN Operations</li>
-                        <li>A+ Content Setup</li>
-                        <li>Flat File Bulk Listing</li>
-                    </ul>
-                </div>
+            <!-- Filter Tabs -->
+            <div class="marketplace-filters">
+                <button type="button" class="mp-filter-btn active" data-filter="all">All Platforms (15)</button>
+                <button type="button" class="mp-filter-btn" data-filter="fashion">Fashion & Retail (8)</button>
+                <button type="button" class="mp-filter-btn" data-filter="qcommerce">Quick & Social Commerce (2)</button>
+                <button type="button" class="mp-filter-btn" data-filter="global">Global & Retail (3)</button>
+                <button type="button" class="mp-filter-btn" data-filter="b2b">B2B Wholesale (2)</button>
+            </div>
 
-                <div class="marketplace-card" style="--accent: #2874F0;">
+            <div class="marketplaces-grid" id="marketplacesGrid">
+                <!-- 1. Amazon -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #FF9900;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-cart-shopping" style="color: #FFE500;"></i>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-brands fa-amazon" style="color: #FF9900;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Amazon</h3>
+                            <span class="mp-type">Listing • Operations • Ads</span>
+                        </div>
                     </div>
-                    <h3>Flipkart</h3>
-                    <p class="mp-type">B2C Retailer</p>
                     <ul class="mp-details">
-                        <li>Assured Listing Audits</li>
-                        <li>Promotions Management</li>
-                        <li>Bulk Catalog Updates</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Single & Bulk Flat-File Uploads, Variation Parent-Child Creation</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Inventory Tracking, Daily Order Dispatch & Return Auditing</span></li>
+                        <li class="mp-ads-highlight"><i class="fa-solid fa-bullhorn"></i> <span><strong>Amazon Ads:</strong> Sponsored Products & PPC Ad Campaigns Management</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #FF3F6C;">
+                <!-- 2. Flipkart -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #2874F0;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-shirt"></i></div>
-                    <h3>Myntra</h3>
-                    <p class="mp-type">B2C Fashion</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-cart-shopping" style="color: #2874F0;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Flipkart</h3>
+                            <span class="mp-type">Listing • Operations • Ads</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>PP MP Listing Standards</li>
-                        <li>Myntra Ads Management</li>
-                        <li>Discount Scheduling</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Single & Bulk Catalog Creation, Category & Spec Mapping</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Stock & Price Updates, Order Processing & Return Tracking</span></li>
+                        <li class="mp-ads-highlight"><i class="fa-solid fa-bullhorn"></i> <span><strong>Flipkart Ads:</strong> Flipkart Performance Ads & Campaign Optimization</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #E81A81;">
+                <!-- 3. Myntra -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #FF3F6C;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-bag-shopping"></i></div>
-                    <h3>Meesho</h3>
-                    <p class="mp-type">B2C Social Commerce</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-shirt" style="color: #FF3F6C;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Myntra</h3>
+                            <span class="mp-type">Listing • Operations • Ads</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>Single & Bulk Uploads</li>
-                        <li>Price Calculator Tools</li>
-                        <li>Return Logs Audit</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Fashion Apparel Cataloging, Size Curves & Style Coding</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Portal Inventory Maintenance, Daily Order Fulfillment & Dispatch</span></li>
+                        <li class="mp-ads-highlight"><i class="fa-solid fa-bullhorn"></i> <span><strong>Myntra Ads:</strong> Myntra Sponsored Visibility & Promotion Campaigns</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #95BF47;">
+                <!-- 4. Nykaa Fashion -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #E80071;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-brands fa-shopify"></i></div>
-                    <h3>Shopify</h3>
-                    <p class="mp-type">B2C Storefront</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-gem" style="color: #E80071;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Nykaa Fashion</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>Theme Customisation</li>
-                        <li>App Integrations</li>
-                        <li>Inventory Sync Systems</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Single & Bulk Fashion Apparel Catalog Uploads</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Inventory Sync, Daily Order Processing & Dispatch Tracking</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #1B4E9B;">
+                <!-- 5. Zepto -->
+                <div class="marketplace-card" data-category="qcommerce" style="--accent: #8B5CF6;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-font-awesome"></i></div>
-                    <h3>AJIO</h3>
-                    <p class="mp-type">B2C Fashion</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-bolt" style="color: #8B5CF6;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Zepto</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>Catalog Templates</li>
-                        <li>Order Dispatch SOPs</li>
-                        <li>Attribute Mapping</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Fast SKU Catalog Onboarding & Product Specifications</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Stock Replenishment Monitoring, Inventory Tracking & Dispatches</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #FFC220;">
+                <!-- 6. Meesho -->
+                <div class="marketplace-card" data-category="qcommerce" style="--accent: #E81A81;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-certificate"></i></div>
-                    <h3>Walmart</h3>
-                    <p class="mp-type">B2C Marketplace</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-bag-shopping" style="color: #E81A81;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Meesho</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>Listing Quality Scores</li>
-                        <li>Inventory Synchronization</li>
-                        <li>Sellers Center Management</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Single & Bulk CSV Catalog Uploads, Variations & Attributes</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Daily Order Label Manifests, Inventory Sync & Return Handling</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #FDE047;">
+                <!-- 7. Shopify -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #95BF47;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-compass"></i></div>
-                    <h3>Noon</h3>
-                    <p class="mp-type">B2C (Middle East)</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-brands fa-shopify" style="color: #95BF47;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Shopify</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>Noon Express Operations</li>
-                        <li>Content Compliance</li>
-                        <li>SKU Mapping</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> D2C Store Product Uploads, Collections, Variants & Tags</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Live Inventory Synchronization, Order Fulfillment & Dispatch</span></li>
                     </ul>
                 </div>
 
-                <div class="marketplace-card" style="--accent: #E40046;">
+                <!-- 8. AJIO -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #1B4E9B;">
                     <div class="card-glow"></div>
-                    <div class="marketplace-icon"><i class="fa-solid fa-truck-fast"></i></div>
-                    <h3>Snapdeal</h3>
-                    <p class="mp-type">B2C Marketplace</p>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-vest-patches" style="color: #1B4E9B;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>AJIO</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
                     <ul class="mp-details">
-                        <li>Daily Dispatch Quality</li>
-                        <li>Bulk Edits</li>
-                        <li>Seller Dashboard Audit</li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Apparel Cataloging, Barcodes, Image Specs & Mapping</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Stock Level Monitoring, Daily Orders & Dispatch</span></li>
                     </ul>
                 </div>
-            </div>
 
-            <!-- Secondary/B2B Section Inside Marketplaces -->
-            <div class="other-platforms-wrap">
-                <h3>Other Platforms Managed:</h3>
-                <div class="other-badges">
-                    <span class="other-badge"><i class="fa-solid fa-tag"></i> Lotus's</span>
-                    <span class="other-badge"><i class="fa-solid fa-store"></i> iMall</span>
-                    <span class="other-badge-b2b"><i class="fa-solid fa-handshake"></i> Bob Club (B2B)</span>
-                    <span class="other-badge-b2b"><i class="fa-solid fa-truck-ramp-box"></i> Solv (B2B)</span>
+                <!-- 9. Snapdeal -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #E40046;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-truck-fast" style="color: #E40046;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Snapdeal</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Single & Bulk Catalog Creation across Product Categories</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Daily Order Manifests, Stock Management & Dispatches</span></li>
+                    </ul>
+                </div>
+
+                <!-- 10. Walmart -->
+                <div class="marketplace-card" data-category="global" style="--accent: #FFC220;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-certificate" style="color: #FFC220;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Walmart</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Item Specs, Global Catalog Uploads & Attribute Tagging</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Inventory Feed Monitoring, Order Tracking & Dispatch</span></li>
+                    </ul>
+                </div>
+
+                <!-- 11. Noon -->
+                <div class="marketplace-card" data-category="global" style="--accent: #FDE047;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-compass" style="color: #b28124;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Noon</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Item Cataloging, Specifications & SKU Creation</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Stock Updates, Fulfillment Coordination & Dispatch</span></li>
+                    </ul>
+                </div>
+
+                <!-- 12. Lotus's -->
+                <div class="marketplace-card" data-category="global" style="--accent: #00A651;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-tags" style="color: #00A651;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Lotus's</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Retail Catalog Ingestion & Product Specifications</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Inventory Thresholds, Order Processing & Dispatch</span></li>
+                    </ul>
+                </div>
+
+                <!-- 13. iMall -->
+                <div class="marketplace-card" data-category="fashion" style="--accent: #0284C7;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-store" style="color: #0284C7;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>iMall</h3>
+                            <span class="mp-type">Listing • Store Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Digital Storefront Cataloging & Product Uploads</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> SKU Inventory Tracking, Order Fulfillment & Dispatch</span></li>
+                    </ul>
+                </div>
+
+                <!-- 14. Bob Club (B2B) -->
+                <div class="marketplace-card" data-category="b2b" style="--accent: #4F46E5;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-handshake" style="color: #4F46E5;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Bob Club</h3>
+                            <span class="mp-type">B2B Listing • Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> Wholesale Bulk Catalog Ingestion & Pack Variants</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Bulk Order Processing, Stock Control & Trade Dispatch</span></li>
+                    </ul>
+                </div>
+
+                <!-- 15. Solv (B2B) -->
+                <div class="marketplace-card" data-category="b2b" style="--accent: #7C3AED;">
+                    <div class="card-glow"></div>
+                    <div class="mp-card-header">
+                        <div class="marketplace-icon"><i class="fa-solid fa-truck-ramp-box" style="color: #7C3AED;"></i></div>
+                        <div class="mp-title-box">
+                            <h3>Solv</h3>
+                            <span class="mp-type">B2B Listing • Operations</span>
+                        </div>
+                    </div>
+                    <ul class="mp-details">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Product Listing:</strong> B2B Verified Trade Cataloging & Specifications</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Store Operations:</strong> Wholesale Order Fulfillment, Inventory & Dispatches</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- AI Tools & Custom Automations Section -->
+    <section id="automations" class="automations-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline"><i class="fa-solid fa-microchip"></i> AI Engineering & Productivity</span>
+                <h2 class="section-title">My Custom AI Automations & Tools</h2>
+                <div class="section-underline"></div>
+                <p class="section-desc">Hand-built Chrome extensions, Python desktop engines, and PowerShell utilities built via AI-assisted development (Antigravity AI & Cursor AI) that slashed manual effort by ~50%.</p>
+            </div>
+
+            <div class="automations-grid">
+                <!-- Tool 1: Meesho Autofill Chrome Extension -->
+                <div class="automation-card highlight-card">
+                    <div class="automation-header">
+                        <div class="automation-icon bg-blue-glow"><i class="fa-brands fa-chrome text-blue"></i></div>
+                        <span class="automation-badge badge-python">Chrome Extension • AI-Assisted</span>
+                    </div>
+                    <h3>AI-Assisted Meesho Autofill Automation</h3>
+                    <p>Engineered and customized a high-speed Chrome extension built with <strong>Antigravity AI</strong> and <strong>Cursor AI</strong> that automates repetitive Meesho listing workflows, eliminating hundreds of manual copy-paste actions per batch.</p>
+                    <ul class="automation-features">
+                        <li><i class="fa-solid fa-check"></i> 1-Click automated form population & specification mapping</li>
+                        <li><i class="fa-solid fa-check"></i> Field-tested on real operational listings with 100% data fidelity</li>
+                        <li><i class="fa-solid fa-check"></i> Slashes SKU upload time from minutes to seconds</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 2: Excel Image Catalog Generator -->
+                <div class="automation-card highlight-card">
+                    <div class="automation-header">
+                        <div class="automation-icon bg-gold-glow"><i class="fa-solid fa-table-list text-gold"></i></div>
+                        <span class="automation-badge badge-node">Python Tool • AI-Assisted</span>
+                    </div>
+                    <h3>AI-Assisted Excel Image Catalog Generator</h3>
+                    <p>Python-powered automation engine built via AI-assisted coding to instantly organize local product image folders and generate structured Excel catalogs with embedded links and specifications for marketplace ingestion.</p>
+                    <ul class="automation-features">
+                        <li><i class="fa-solid fa-check"></i> Automatic scan of multi-folder image directories</li>
+                        <li><i class="fa-solid fa-check"></i> Instant generation of marketplace-ready Excel sheets</li>
+                        <li><i class="fa-solid fa-check"></i> Eliminates manual SKU image naming and file linking errors</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 3: Batch Image Compression Tool -->
+                <div class="automation-card highlight-card">
+                    <div class="automation-header">
+                        <div class="automation-icon bg-green-glow"><i class="fa-solid fa-compress text-green"></i></div>
+                        <span class="automation-badge badge-ps">Python & Batch • AI-Assisted</span>
+                    </div>
+                    <h3>AI-Assisted Image Compression Tool</h3>
+                    <p>Local batch compression workflow engineered with AI assistance to rapidly optimize high-resolution product photos before uploads, keeping file sizes strictly under marketplace limits without losing visual clarity.</p>
+                    <ul class="automation-features">
+                        <li><i class="fa-solid fa-check"></i> Lossless compression under the 2 MB marketplace threshold</li>
+                        <li><i class="fa-solid fa-check"></i> Multi-folder & subfolder concurrent batch processing</li>
+                        <li><i class="fa-solid fa-check"></i> Completely eliminates upload rejection due to oversize files</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 4: Internal Image to PDF Generator -->
+                <div class="automation-card">
+                    <div class="automation-header">
+                        <div class="automation-icon bg-purple-glow"><i class="fa-solid fa-file-pdf text-purple"></i></div>
+                        <span class="automation-badge badge-batch">Python & PDF Engine</span>
+                    </div>
+                    <h3>Internal Image to PDF Generator</h3>
+                    <p>Compiles multi-style product photos into a unified, high-resolution PDF catalog document in under 1 minute! Automatically scans deep directory trees with perfect alignment and uniform scaling.</p>
+                    <ul class="automation-features">
+                        <li><i class="fa-solid fa-check"></i> Multi-style folder compilation in under 60 seconds</li>
+                        <li><i class="fa-solid fa-check"></i> Automatic canvas centering & consistent margin padding</li>
+                        <li><i class="fa-solid fa-check"></i> 1-Click execution for client presentations and catalogs</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 5: Bulk Format Converter -->
+                <div class="automation-card">
+                    <div class="automation-header">
+                        <div class="automation-icon bg-blue-glow"><i class="fa-solid fa-file-image text-blue"></i></div>
+                        <span class="automation-badge badge-node">Multi-Format Engine</span>
+                    </div>
+                    <h3>Bulk Format Converter & Scaler</h3>
+                    <p>High-speed format conversion engine (JPG ↔ PNG ↔ WebP) that recursively scans entire product directories in seconds to meet varying platform image extension criteria.</p>
+                    <ul class="automation-features">
+                        <li><i class="fa-solid fa-check"></i> Lightning-fast multi-format batch conversion</li>
+                        <li><i class="fa-solid fa-check"></i> Preserves transparency & color profiles accurately</li>
+                        <li><i class="fa-solid fa-check"></i> Simultaneous multi-folder directory conversion</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 6: Automated Image Aligner & Cropper -->
+                <div class="automation-card">
+                    <div class="automation-header">
+                        <div class="automation-icon bg-gold-glow"><i class="fa-solid fa-crop-simple text-gold"></i></div>
+                        <span class="automation-badge badge-vibe">PowerShell & Script</span>
+                    </div>
+                    <h3>Automated Image Aligner & Cropper</h3>
+                    <p>PowerShell & Python automation tool (<code>Aligner.ps1</code>) that automatically crops, centers, and pads raw supplier imagery into compliant 1:1 square or 3:4 portrait ratios.</p>
+                    <ul class="automation-features">
+                        <li><i class="fa-solid fa-check"></i> Aspect ratio presets for Amazon, Flipkart & Myntra</li>
+                        <li><i class="fa-solid fa-check"></i> Automated pure-white background border padding</li>
+                        <li><i class="fa-solid fa-check"></i> 1-Click execution via <code>.bat</code> runner</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Freelance Services Offered Section -->
     <section id="services" class="services-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tagline">My Services</span>
-                <h2 class="section-title">E-Commerce Services I Offer</h2>
+                <span class="section-tagline">Client Services</span>
+                <h2 class="section-title">Freelance Services I Offer</h2>
                 <div class="section-underline"></div>
-                <p class="section-desc">Maximizing organic traffic and listings visibility through zero-error seller
-                    center administration.</p>
+                <p class="section-desc">Helping independent brands, D2C sellers, and agencies scale their multi-marketplace presence and eliminate manual bottlenecks.</p>
             </div>
 
             <div class="services-grid">
                 <!-- Service 1 -->
                 <div class="service-card">
-                    <div class="service-icon"><i class="fa-solid fa-id-card"></i></div>
+                    <div class="service-icon"><i class="fa-solid fa-shop"></i></div>
                     <h3>Marketplace Account Setup & Management</h3>
-                    <p>End-to-end setup and onboarding of seller storefronts across Amazon, Myntra, Flipkart, Meesho, Ajio, Shopify — ensuring brand approvals, shipping template configurations, and initial policy validations.</p>
+                    <p>End-to-end seller onboarding, KYC verification, brand registry, shipping templates, and daily store operations on Amazon, Flipkart, Myntra, Meesho, Nykaa Fashion, Zepto & Shopify.</p>
+                    <ul class="service-deliverables">
+                        <li><i class="fa-solid fa-check"></i> Zero-violation store activation</li>
+                        <li><i class="fa-solid fa-check"></i> Category ungating & approval management</li>
+                        <li><i class="fa-solid fa-check"></i> Daily seller dashboard health monitoring</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Hire for this Service <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
 
                 <!-- Service 2 -->
                 <div class="service-card">
-                    <div class="service-icon"><i class="fa-solid fa-file-excel"></i></div>
-                    <h3>Bulk Catalog & SKU Management</h3>
-                    <p>Handling thousands of product files using Flat Files (CSV/Excel). Expert at mapping parameters, attributes, child-parent variation architectures, and image assets across B2C & B2B platforms.</p>
+                    <div class="service-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                    <h3>Bulk Listing, Catalog & SKU Management</h3>
+                    <p>High-volume product uploads across 15 platforms (10,000+ SKUs uploaded to date). Parent-child variations, attribute enrichment, flat-file processing, and zero catalog error standards.</p>
+                    <ul class="service-deliverables">
+                        <li><i class="fa-solid fa-check"></i> Single & bulk flat-file CSV uploads</li>
+                        <li><i class="fa-solid fa-check"></i> Accurate size, color & fabric variations</li>
+                        <li><i class="fa-solid fa-check"></i> Fast catalog error & suppression fixes</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Hire for this Service <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
 
                 <!-- Service 3 -->
                 <div class="service-card">
                     <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
                     <h3>AI-Powered Product Image Generation</h3>
-                    <p>Generating and optimizing product images using Gemini AI, Claude AI, ChatGPT, Google Flow, Grok, Antigravity AI & Cursor AI for faster catalog turnaround and enhanced listing visuals.</p>
+                    <p>Creating photorealistic lifestyle product images and advertising creative using Gemini AI, Claude AI, ChatGPT, Google Flow, and Grok for higher click-through rates.</p>
+                    <ul class="service-deliverables">
+                        <li><i class="fa-solid fa-check"></i> AI model imagery & studio-grade backgrounds</li>
+                        <li><i class="fa-solid fa-check"></i> Rapid variations testing for seasonal sales</li>
+                        <li><i class="fa-solid fa-check"></i> Photoshop touch-ups & brand watermark removal</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Hire for this Service <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
 
                 <!-- Service 4 -->
                 <div class="service-card">
-                    <div class="service-icon"><i class="fa-solid fa-sliders"></i></div>
-                    <h3>Inventory & Price Automation</h3>
-                    <p>Designing custom inventory trackers in MS Excel (using SUMIF, VLOOKUP, and IF tables) to monitor live inventory, prevent out-of-stock scenarios, and execute swift pricing updates.</p>
+                    <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Product Image Placement & Photoshop Editing</h3>
+                    <p>High-precision product image framing, background cleaning, color correction, aspect ratio conformity (1:1 & 3:4), and multi-angle catalog compilation.</p>
+                    <ul class="service-deliverables">
+                        <li><i class="fa-solid fa-check"></i> Pure white marketplace compliant backgrounds</li>
+                        <li><i class="fa-solid fa-check"></i> Uniform canvas dimensions & alignment</li>
+                        <li><i class="fa-solid fa-check"></i> Batch compression under upload size limits</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Hire for this Service <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
 
                 <!-- Service 5 -->
                 <div class="service-card">
                     <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-                    <h3>Product Content Optimization</h3>
-                    <p>Improving listing CTR and conversions via search-optimized titles, descriptions, bullet points, backend search terms, and high-converting keyword placement.</p>
+                    <h3>Content Optimization & E-Commerce SEO</h3>
+                    <p>Crafting algorithm-friendly titles, high-conversion bullet points, descriptive search terms, and specification data entry that lift organic ranking and buyer trust.</p>
+                    <ul class="service-deliverables">
+                        <li><i class="fa-solid fa-check"></i> Competitor keyword harvesting</li>
+                        <li><i class="fa-solid fa-check"></i> Conversion-focused feature bullets</li>
+                        <li><i class="fa-solid fa-check"></i> A+ / Enhanced Brand Content layouts</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Hire for this Service <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
 
                 <!-- Service 6 -->
                 <div class="service-card">
-                    <div class="service-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
-                    <h3>Marketplace Compliance Audits</h3>
-                    <p>Resolving search suppressions, listing errors, listing mapping issues, category mismatches, and compliance flags. Seller performance improvement across all major platforms.</p>
+                    <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Compliance Audits & Workflow Automation</h3>
+                    <p>Audit seller stores for policy risks, pricing mismatches, and sluggish manual processes. Engineering bespoke AI automation tools to slash your operational labor costs.</p>
+                    <ul class="service-deliverables">
+                        <li><i class="fa-solid fa-check"></i> Full store listing health & pricing audits</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Chrome extensions & desktop tools</li>
+                        <li><i class="fa-solid fa-check"></i> Excel tracker setup (VLOOKUP, Pivot Tables)</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Hire for this Service <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Freelance Inquiry Callout Banner -->
+            <div class="freelance-callout-banner">
+                <div class="callout-content">
+                    <h3>Need reliable marketplace management or catalog automation?</h3>
+                    <p>Available for ongoing retainer contracts, part-time store administration, and one-time bulk catalog projects.</p>
+                </div>
+                <div class="callout-actions">
+                    <a href="https://wa.me/919487676941?text=Hi%20Tamil,%20I%20want%20to%20discuss%20a%20freelance%20e-commerce%20project%20with%20you."
+                        target="_blank" class="btn btn-whatsapp-direct">
+                        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fa-solid fa-envelope"></i> Send Project Details
+                    </a>
                 </div>
             </div>
         </div>
@@ -407,185 +804,267 @@
     <section id="experience" class="experience-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tagline">My Career Path</span>
+                <span class="section-tagline">Professional Career</span>
                 <h2 class="section-title">Work Experience</h2>
                 <div class="section-underline"></div>
+                <p class="section-desc">My professional trajectory across e-commerce operations, bulk cataloging, and automation engineering.</p>
             </div>
 
             <div class="timeline">
-                <!-- Knit Kingdom -->
+                <!-- Role 1: Knit Kingdom - Team Leader -->
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">Nov 2025 – Present</div>
+                    <div class="timeline-date">September 2026 – Present</div>
                     <div class="timeline-content">
-                        <h3>E-Commerce Listing Admin</h3>
+                        <div class="timeline-role-badge">Current Leadership Role</div>
+                        <h3>Team Leader – E-Commerce Operations</h3>
                         <span class="company-name"><i class="fa-solid fa-building"></i> Knit Kingdom, Tiruppur</span>
-                        <p class="experience-summary">Lead administrator for multi-platform retail seller accounts, managing extensive catalogs and inventory pipelines with AI-powered tools.</p>
+                        <p class="experience-summary">Spearheading e-commerce operations, delegating daily listing, catalog, and inventory tasks across 15 marketplace platforms while pioneering custom AI workflows.</p>
                         <ul class="experience-points">
-                            <li>Administered 12+ active marketplace seller accounts across Amazon, Myntra, Flipkart, Meesho, Ajio, Walmart, and Shopify — achieving 100% listing accuracy and zero compliance violations.</li>
-                            <li>Spearheaded bulk product uploads for 9,000+ SKUs, encompassing end-to-end digital catalog creation, product specification standardisation, and high-quality image data management.</li>
-                            <li>Eliminated pricing discrepancies by implementing real-time stock level monitoring and enforcing marketplace operational guidelines across 7+ platforms, reducing error rate to near zero.</li>
-                            <li>Generated AI-powered product images using Gemini AI, Claude AI, ChatGPT, Google Flow, and Grok to enhance listing visuals and support faster catalog turnaround.</li>
-                            <li>Reduced reporting and inventory update durations by 40% through advanced MS Excel formulas (VLOOKUP, SUMIF, Pivot Tables, Data Cleaning).</li>
+                            <li>Spearheaded the e-commerce operations team, delegating daily listing, catalog, and inventory tasks and driving 100% accuracy and marketplace policy compliance across 15 platforms.</li>
+                            <li>Slashed manual workload by ~50% by engineering AI automation workflows for listing and data tasks using Antigravity AI and Cursor AI.</li>
+                            <li>Elevated listing quality with product image placement and edits in Adobe Photoshop and AI-generated visuals.</li>
+                            <li>Monitored multi-channel seller account health, ensuring zero violations, fast dispute resolution, and 100% adherence to platform SOPs.</li>
                         </ul>
                     </div>
                 </div>
 
+                <!-- Role 2: Knit Kingdom - Listing Admin -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">November 2025 – August 2026</div>
+                    <div class="timeline-content">
+                        <h3>E-Commerce Listing Admin</h3>
+                        <span class="company-name"><i class="fa-solid fa-building"></i> Knit Kingdom, Tiruppur</span>
+                        <p class="experience-summary">Administered 13+ active marketplace seller accounts, executing bulk product uploads for 10,000+ SKUs and maintaining error-free inventory records.</p>
+                        <ul class="experience-points">
+                            <li>Administered 13+ active marketplace seller accounts across Amazon, Flipkart, Myntra, Meesho, Ajio, Snapdeal, Nykaa Fashion, Zepto, Shopify, Walmart, Noon, Lotus, and Imall, achieving 100% listing accuracy and zero compliance violations.</li>
+                            <li>Spearheaded bulk product uploads for 10,000+ SKUs (900+ SKUs per month), encompassing end-to-end digital catalog creation, product specification standardization, and high-quality image data management.</li>
+                            <li>Eliminated pricing discrepancies by implementing real-time stock level monitoring and enforcing marketplace operational guidelines across 13+ platforms, reducing error rate to near zero.</li>
+                            <li>Generated AI-powered product images using Gemini AI, Claude AI, ChatGPT, Google Flow, and Grok to enhance listing visuals and support faster catalog turnaround.</li>
+                            <li>Engineered MS Excel trackers (VLOOKUP, SUMIF, Pivot Tables) that cut manual reporting time by ~40%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 3: Freelance Product Listing & AI Image Generation -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Ongoing</div>
+                    <div class="timeline-content">
+                        <div class="timeline-role-badge freelancer">Independent Consultant</div>
+                        <h3>Freelance Product Listing & AI Image Generation</h3>
+                        <span class="company-name"><i class="fa-solid fa-laptop-code"></i> Freelancer — Global & Domestic Sellers</span>
+                        <p class="experience-summary">Delivering high-conversion multi-channel cataloging, AI image creation, and custom automation scripts for independent brands and retail clients.</p>
+                        <ul class="experience-points">
+                            <li>Delivered product listing, catalog creation, and SKU management for sellers and brands across B2C & B2B marketplaces.</li>
+                            <li>Generated AI product and marketing images with Adobe Photoshop clean-up and precise image placement.</li>
+                            <li>Automated repetitive manual tasks with AI workflows, accelerating turnaround time for clients.</li>
+                            <li>Conducted complete listing audits and keyword optimizations to enhance organic search impressions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 4: Emerald Jewel Industry India Pvt Ltd -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">June 2025 – September 2025</div>
+                    <div class="timeline-content">
+                        <h3>Data Entry & Inventory Specialist</h3>
+                        <span class="company-name"><i class="fa-solid fa-gem"></i> Emerald Jewel Industry India Pvt Ltd, Coimbatore</span>
+                        <p class="experience-summary">Processed high-volume stock records and finished goods data with zero redundancy and strict standard operating procedure compliance.</p>
+                        <ul class="experience-points">
+                            <li>Processed high-volume stock and finished goods records over 4 months with zero data redundancy and 100% SOP compliance.</li>
+                            <li>Achieved 100% SOP compliance in stock logging, physical verification, and quality checks.</li>
+                            <li>Cut manual reconciliation effort by 30%+ through structured daily and weekly management reports.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects & Academic Achievements Section -->
+    <!-- Projects, Skills & Academic Background Section -->
     <section id="projects" class="projects-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tagline">Built With AI Assistance</span>
-                <h2 class="section-title">Projects & Academic Background</h2>
+                <span class="section-tagline">Technical Foundation</span>
+                <h2 class="section-title">Projects, Education & Certifications</h2>
                 <div class="section-underline"></div>
+                <p class="section-desc">Academic training in Computer Science backed by industry certifications and software development expertise.</p>
             </div>
 
-            <div class="projects-grid-full">
-                <!-- Project 1: Meesho Autofill Chrome Extension -->
-                <div class="project-card">
-                    <div class="project-image-placeholder">
-                        <i class="fa-brands fa-chrome"></i>
-                        <span class="tech-stack-tags">Antigravity AI | Cursor AI | Chrome Extension</span>
+            <!-- Academic & Core Project Showcase -->
+            <div class="academic-project-wrap">
+                <div class="academic-project-card">
+                    <div class="project-card-header">
+                        <div class="proj-icon"><i class="fa-solid fa-robot"></i></div>
+                        <div>
+                            <span class="badge-project">Final Year Academic Project</span>
+                            <h3>AI Chatbot Platform</h3>
+                            <p class="proj-stack">React.js • JavaScript • CSS3 • Google Gemini API</p>
+                        </div>
                     </div>
-                    <div class="project-details">
-                        <h3>Meesho Autofill Automation <span class="badge-project">AI-Assisted</span></h3>
-                        <p>Developed and customized a Chrome extension that automates Meesho listing and autofill workflows, cutting repetitive manual data entry.</p>
-                        <ul>
-                            <li>Used Antigravity AI and Cursor AI to develop and customize the extension logic.</li>
-                            <li>Tested and validated automation against real-world e-commerce operations for error-free performance.</li>
-                            <li>Customized prompts and workflows to improve productivity across listing tasks.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 2: Excel Image Catalog Generator -->
-                <div class="project-card">
-                    <div class="project-image-placeholder">
-                        <i class="fa-solid fa-file-excel"></i>
-                        <span class="tech-stack-tags">Python | AI-Assisted | Excel Automation</span>
-                    </div>
-                    <div class="project-details">
-                        <h3>Excel Image Catalog Generator <span class="badge-project">AI-Assisted</span></h3>
-                        <p>Built and customized a Python-based image-to-Excel automation tool using AI-assisted development to speed up catalog creation.</p>
-                        <ul>
-                            <li>Automated image organization and Excel catalog generation for streamlined product management.</li>
-                            <li>Reduced manual catalog creation time significantly for bulk product uploads.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 3: Image Compression Tool -->
-                <div class="project-card">
-                    <div class="project-image-placeholder">
-                        <i class="fa-solid fa-compress"></i>
-                        <span class="tech-stack-tags">Python | Batch Processing | AI-Assisted</span>
-                    </div>
-                    <div class="project-details">
-                        <h3>Image Compression Tool <span class="badge-project">AI-Assisted</span></h3>
-                        <p>Developed a local image compression workflow using AI-generated code, customized for batch image optimization ahead of marketplace uploads.</p>
-                        <ul>
-                            <li>Automated batch image optimization to meet marketplace size requirements.</li>
-                            <li>Reduced upload errors caused by oversized product images significantly.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 4: AI Chatbot -->
-                <div class="project-card">
-                    <div class="project-image-placeholder">
-                        <i class="fa-solid fa-robot"></i>
-                        <span class="tech-stack-tags">React.js | CSS | Gemini API</span>
-                    </div>
-                    <div class="project-details">
-                        <h3>AI Chatbot Platform <span class="badge-project">Final Year Project</span></h3>
-                        <p>Developed a fully responsive AI interaction platform integrated with Google Gemini API, delivering real-time conversational responses.</p>
-                        <ul>
-                            <li>Architected complete front-end infrastructure including API call optimisation and state management.</li>
-                            <li>Implemented dynamic UI rendering for high-performance user interactions.</li>
-                        </ul>
-                    </div>
+                    <p class="proj-desc">
+                        Developed a fully responsive AI interaction web application integrated with the <strong>Google Gemini API</strong>, delivering real-time conversational responses, robust state management, and a clean, high-performance front-end user experience.
+                    </p>
+                    <ul class="proj-points">
+                        <li><i class="fa-solid fa-check"></i> Architected complete front-end infrastructure with React.js and dynamic UI rendering.</li>
+                        <li><i class="fa-solid fa-check"></i> Optimized real-time API call latency and implemented resilient error handling states.</li>
+                        <li><i class="fa-solid fa-check"></i> Designed mobile-responsive conversational UI with markdown output support.</li>
+                    </ul>
                 </div>
             </div>
 
-            <!-- Skills & Education Row -->
+            <!-- Skills & Education Grid -->
             <div class="skills-edu-row">
-                <!-- AI Tools & Technical Skills -->
+                <!-- Left: Complete Technical Skills Breakdown -->
                 <div class="skills-card">
-                    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> AI & Technical Skills</h3>
+                    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Comprehensive Technical Skills</h3>
+
                     <div class="skills-group">
-                        <h4>AI Image Generation Tools</h4>
+                        <h4>15 Marketplace Platforms</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag mp">Amazon (FBA/MFN)</span>
+                            <span class="skill-tag mp">Flipkart</span>
+                            <span class="skill-tag mp">Myntra</span>
+                            <span class="skill-tag mp">Nykaa Fashion</span>
+                            <span class="skill-tag mp">Zepto</span>
+                            <span class="skill-tag mp">Meesho</span>
+                            <span class="skill-tag mp">Shopify</span>
+                            <span class="skill-tag mp">AJIO</span>
+                            <span class="skill-tag mp">Snapdeal</span>
+                            <span class="skill-tag mp">Walmart</span>
+                            <span class="skill-tag mp">Noon</span>
+                            <span class="skill-tag mp">Lotus's</span>
+                            <span class="skill-tag mp">iMall</span>
+                            <span class="skill-tag mp b2b">Bob Club (B2B)</span>
+                            <span class="skill-tag mp b2b">Solv (B2B)</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <h4>AI Image Generation & Editing</h4>
                         <div class="skill-tags">
                             <span class="skill-tag ai"><i class="fa-brands fa-google"></i> Gemini AI</span>
                             <span class="skill-tag ai">Claude AI</span>
                             <span class="skill-tag ai">ChatGPT</span>
                             <span class="skill-tag ai">Google Flow</span>
                             <span class="skill-tag ai">Grok</span>
+                            <span class="skill-tag excel"><i class="fa-solid fa-palette"></i> Adobe Photoshop (Basic)</span>
                         </div>
                     </div>
+
                     <div class="skills-group">
                         <h4>AI Coding & Automation Tools</h4>
                         <div class="skill-tags">
                             <span class="skill-tag dev"><i class="fa-solid fa-robot"></i> Antigravity AI</span>
                             <span class="skill-tag dev">Cursor AI</span>
+                            <span class="skill-tag dev">Chrome Extension Dev</span>
+                            <span class="skill-tag dev">Python Automation</span>
+                            <span class="skill-tag dev">PowerShell Scripting</span>
                         </div>
                     </div>
+
                     <div class="skills-group">
-                        <h4>Web Technologies (AI-Assisted)</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag web">HTML</span>
-                            <span class="skill-tag web">CSS</span>
-                            <span class="skill-tag web">JavaScript</span>
-                            <span class="skill-tag web">React.js</span>
-                            <span class="skill-tag web">Python</span>
-                            <span class="skill-tag web">SQL</span>
-                        </div>
-                    </div>
-                    <div class="skills-group">
-                        <h4>Software & Excel</h4>
+                        <h4>Spreadsheets & Data Management</h4>
                         <div class="skill-tags">
                             <span class="skill-tag excel"><i class="fa-solid fa-table"></i> MS Excel (Advanced)</span>
                             <span class="skill-tag excel">VLOOKUP</span>
                             <span class="skill-tag excel">SUMIF</span>
                             <span class="skill-tag excel">Pivot Tables</span>
+                            <span class="skill-tag excel">Data Cleaning</span>
+                            <span class="skill-tag excel">MS Word</span>
+                            <span class="skill-tag excel">Flat-File CSVs</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <h4>Web & Programming (AI-Assisted)</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag web">HTML5</span>
+                            <span class="skill-tag web">CSS3</span>
+                            <span class="skill-tag web">JavaScript (ES6+)</span>
+                            <span class="skill-tag web"><i class="fa-brands fa-react"></i> React.js</span>
+                            <span class="skill-tag web">Python (Familiar)</span>
+                            <span class="skill-tag web">SQL (Familiar)</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <h4>E-Commerce Operations & Advertising</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag ops">Amazon Ads</span>
+                            <span class="skill-tag ops">Myntra Ads</span>
+                            <span class="skill-tag ops">Bulk Listing (10k+ SKUs)</span>
+                            <span class="skill-tag ops">Catalog Management</span>
+                            <span class="skill-tag ops">SKU Management</span>
+                            <span class="skill-tag ops">Order Processing</span>
+                            <span class="skill-tag ops">Team Leadership</span>
+                            <span class="skill-tag ops">SOP Compliance</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Education & Certifications -->
+                <!-- Right: Education & All 5 Certifications -->
                 <div class="education-details-card">
                     <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
                     <div class="edu-item">
                         <h4>B.Sc. Computer Science</h4>
-                        <p class="edu-meta">Bharathiar University (2022–2025) | CGPA: 67.0</p>
+                        <p class="edu-meta"><strong>Bharathiar University</strong> (2022–2025)</p>
+                        <span class="edu-score"><i class="fa-solid fa-chart-line"></i> CGPA: 67.0</span>
                     </div>
                     <div class="edu-item">
-                        <h4>Class 12 — State Board</h4>
-                        <p class="edu-meta">Govt. Hr. Sec. School, Veerapandi (2021–2022) | 61.83%</p>
+                        <h4>Class 12 — State Board (HSC)</h4>
+                        <p class="edu-meta">Govt. Higher Secondary School, Veerapandi (2021–2022)</p>
+                        <span class="edu-score"><i class="fa-solid fa-chart-line"></i> Percentage: 61.83%</span>
                     </div>
                     <div class="edu-item">
-                        <h4>Class 10 — State Board</h4>
-                        <p class="edu-meta">Govt. Hr. Sec. School, K. Chettipalaiyam (2019–2020) | 60.4%</p>
+                        <h4>Class 10 — State Board (SSLC)</h4>
+                        <p class="edu-meta">Govt. High School, Chettipalayam, Tiruppur (2019–2020)</p>
+                        <span class="edu-score"><i class="fa-solid fa-chart-line"></i> Percentage: 60.4%</span>
                     </div>
 
+                    <!-- All 5 Certifications from Resume -->
                     <div class="certifications-block">
-                        <h3><i class="fa-solid fa-award"></i> Certifications</h3>
+                        <h3><i class="fa-solid fa-award"></i> Professional Certifications</h3>
                         <div class="cert-grid">
-                            <span class="cert-badge"><i class="fa-solid fa-database"></i> Accenture — Data Analytics & Visualization</span>
-                            <span class="cert-badge"><i class="fa-solid fa-circle-dot"></i> Oracle — Fundamentals Certificate</span>
-                            <span class="cert-badge"><i class="fa-solid fa-brain"></i> IBM — AI Professional Excellence</span>
-                            <span class="cert-badge"><i class="fa-solid fa-table"></i> Great Learning — Excel for Beginners</span>
+                            <div class="cert-badge-card">
+                                <i class="fa-solid fa-chart-pie text-accent"></i>
+                                <div>
+                                    <h5>Data Analytics & Visualization</h5>
+                                    <p>Accenture (Job Simulation)</p>
+                                </div>
+                            </div>
+                            <div class="cert-badge-card">
+                                <i class="fa-solid fa-database text-gold"></i>
+                                <div>
+                                    <h5>Oracle Fundamentals Certificate</h5>
+                                    <p>Oracle</p>
+                                </div>
+                            </div>
+                            <div class="cert-badge-card">
+                                <i class="fa-solid fa-brain text-blue"></i>
+                                <div>
+                                    <h5>AI Professional Excellence Recognition</h5>
+                                    <p>IBM</p>
+                                </div>
+                            </div>
+                            <div class="cert-badge-card">
+                                <i class="fa-solid fa-table text-green"></i>
+                                <div>
+                                    <h5>Excel for Beginners Certificate</h5>
+                                    <p>Great Learning</p>
+                                </div>
+                            </div>
+                            <div class="cert-badge-card">
+                                <i class="fa-solid fa-file-excel text-green"></i>
+                                <div>
+                                    <h5>Data Analytics using Excel Certificate</h5>
+                                    <p>Great Learning</p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-
-                    <div class="personal-block">
-                        <h3><i class="fa-solid fa-user"></i> Personal Details</h3>
-                        <p><i class="fa-solid fa-language"></i> Languages: Tamil (Native), English (Professional)</p>
-                        <p><i class="fa-solid fa-location-dot"></i> Tiruppur, Tamil Nadu – 641605</p>
-                        <p><i class="fa-solid fa-briefcase"></i> Open to Freelance, Part-time & Remote Projects</p>
                     </div>
                 </div>
             </div>
@@ -596,32 +1075,30 @@
     <section id="contact" class="contact-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tagline">Start a Project</span>
-                <h2 class="section-title">Get In Touch</h2>
+                <span class="section-tagline">Get In Touch</span>
+                <h2 class="section-title">Start a Project With Tamil</h2>
                 <div class="section-underline"></div>
-                <p class="section-desc">Submit an inquiry below. You'll receive instant confirmations and I will get
-                    back to you within 24 hours.</p>
+                <p class="section-desc">Have a seller account to launch, bulk SKUs to upload, or need custom automation tools? Let's talk.</p>
             </div>
 
             <div class="contact-layout">
                 <!-- Contact Details -->
                 <div class="contact-info">
-                    <h3>Let's build something exceptional together</h3>
-                    <p>Have an e-commerce catalog that needs organizing, new seller store openings, or need to automate
-                        your spreadsheet records? Send a message!</p>
+                    <h3>Let's scale your e-commerce operations</h3>
+                    <p>Whether you require multi-channel marketplace administration, 10,000+ SKU bulk cataloging, or custom AI script engineering, I am available to help.</p>
 
                     <div class="info-list">
                         <div class="info-card">
                             <i class="fa-solid fa-phone info-icon"></i>
                             <div>
-                                <span>Phone</span>
+                                <span>Phone Number</span>
                                 <a href="tel:+919487676941">+91 9487676941</a>
                             </div>
                         </div>
                         <div class="info-card">
                             <i class="fa-regular fa-envelope info-icon"></i>
                             <div>
-                                <span>Email</span>
+                                <span>Email Address</span>
                                 <a href="mailto:tamilarasuofficials@gmail.com">tamilarasuofficials@gmail.com</a>
                             </div>
                         </div>
@@ -629,22 +1106,26 @@
                             <i class="fa-solid fa-location-dot info-icon"></i>
                             <div>
                                 <span>Based in</span>
-                                <p>Tiruppur, Tamil Nadu, India</p>
+                                <p>Tiruppur, Tamil Nadu – 641605</p>
                             </div>
                         </div>
                     </div>
 
                     <div class="social-links-wrap">
-                        <h4>Connect Socially:</h4>
+                        <h4>Connect Directly:</h4>
                         <div class="social-links">
-                            <a href="https://wa.me/qr/UKOIRVT3MRYSN1" target="_blank" class="social-btn whatsapp-color"
-                                aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="https://wa.me/919487676941?text=Hello%20Tamil,%20I%20am%20reaching%20out%20from%20your%20portfolio."
+                                target="_blank" class="social-btn whatsapp-color" aria-label="Chat on WhatsApp" title="WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
                             <a href="https://www.linkedin.com/in/tamilarasu-s-087610273" target="_blank"
-                                class="social-btn linkedin-color" aria-label="LinkedIn Profile"><i
-                                    class="fa-brands fa-linkedin-in"></i></a>
+                                class="social-btn linkedin-color" aria-label="LinkedIn Profile" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
                             <a href="https://www.instagram.com/_mr__bharani_" target="_blank"
-                                class="social-btn instagram-color" aria-label="Instagram Profile"><i
-                                    class="fa-brands fa-instagram"></i></a>
+                                class="social-btn instagram-color" aria-label="Instagram Profile" title="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -653,25 +1134,23 @@
                 <div class="contact-form-container">
                     <div class="form-glass-card">
                         <div class="form-header-wrap">
-                            <h4>Inquiry Form</h4>
-                            <span class="notice-text">Dual Channels: Email & WhatsApp Alerts</span>
+                            <h4>Send an Inquiry</h4>
+                            <span class="notice-text">Direct email delivery or instant WhatsApp submission</span>
                         </div>
 
-                        <!-- Form submits using Web3Forms AJAX in app.js -->
                         <form id="portfolioContactForm" class="contact-form">
                             <!-- Hidden Fields for Web3Forms configuration -->
-                            <!-- Tamil's Free Web3Forms key can be placed here. We will configure a fallback modal or instruction so Tamil can customize it. -->
                             <input type="hidden" name="access_key" id="web3FormsKey"
                                 value="395232f5-7384-4436-80f3-195d3e2756f1">
-                            <input type="hidden" name="subject" value="New Portfolio Lead - Tamilarasu S">
-                            <input type="hidden" name="from_name" value="Tamil's E-Commerce Portfolio">
+                            <input type="hidden" name="subject" value="New Portfolio Inquiry - Tamilarasu S">
+                            <input type="hidden" name="from_name" value="Tamilarasu S Portfolio">
                             <input type="checkbox" name="botcheck" class="hidden-field" style="display: none;">
 
                             <div class="form-group">
                                 <label for="formName">Your Name *</label>
                                 <div class="input-icon-wrapper">
                                     <i class="fa-regular fa-user"></i>
-                                    <input type="text" id="formName" name="name" placeholder="John Doe" required>
+                                    <input type="text" id="formName" name="name" placeholder="Your Name or Company" required>
                                 </div>
                             </div>
 
@@ -680,62 +1159,51 @@
                                     <label for="formEmail">Email Address *</label>
                                     <div class="input-icon-wrapper">
                                         <i class="fa-regular fa-envelope"></i>
-                                        <input type="email" id="formEmail" name="email" placeholder="john@example.com"
-                                            required>
+                                        <input type="email" id="formEmail" name="email" placeholder="name@domain.com" required>
                                     </div>
                                 </div>
                                 <div class="form-group">
                                     <label for="formPhone">Phone Number</label>
                                     <div class="input-icon-wrapper">
                                         <i class="fa-solid fa-phone"></i>
-                                        <input type="tel" id="formPhone" name="phone" placeholder="9876543210">
+                                        <input type="tel" id="formPhone" name="phone" placeholder="+91 98765 43210">
                                     </div>
                                 </div>
                             </div>
 
                             <div class="form-group">
-                                <label for="formMarketplace">Target Platform / Service Required</label>
+                                <label for="formService">Service Required / Topic</label>
                                 <div class="input-icon-wrapper">
                                     <i class="fa-solid fa-shop"></i>
-                                    <select id="formMarketplace" name="service_interest">
-                                        <option value="General E-Commerce Consultation">General E-Commerce Consultation
-                                        </option>
-                                        <option value="Amazon Account Setup & Listings">Amazon Account Setup & Listings
-                                        </option>
-                                        <option value="Flipkart/Myntra/Meesho Uploads">Flipkart/Myntra/Meesho Uploads
-                                        </option>
-                                        <option value="Shopify Store Management">Shopify Store Management</option>
-                                        <option value="Excel inventory & Stock Sheet Setup">Excel inventory & Stock
-                                            Sheet Setup</option>
-                                        <option value="Full Marketplace Listing Audit">Full Marketplace Listing Audit
-                                        </option>
-                                        <option value="Freelance Contract Proposal">Freelance Contract Proposal</option>
+                                    <select id="formService" name="service_interest">
+                                        <option value="Marketplace Account Setup & Management">Marketplace Account Setup & Management (Amazon, Nykaa, Zepto, etc.)</option>
+                                        <option value="Bulk Product Listing & SKU Management">Bulk Product Listing & SKU Management (10k+ SKUs)</option>
+                                        <option value="AI Product Image Generation & Photoshop">AI Product Image Generation & Photoshop Retouching</option>
+                                        <option value="Custom AI Automation / Chrome Extension">Custom AI Automation Tool / Chrome Extension</option>
+                                        <option value="Full Marketplace Listing & Health Audit">Full Marketplace Listing & Health Audit</option>
+                                        <option value="Freelance Retainer Proposal">Freelance Retainer Contract Proposal</option>
                                     </select>
                                 </div>
                             </div>
 
                             <div class="form-group">
-                                <label for="formMessage">Message *</label>
+                                <label for="formMessage">Project Details / Message *</label>
                                 <textarea id="formMessage" name="message" rows="4"
-                                    placeholder="Detail your listing requirements, SKU sizes, or B2B/B2C marketplace challenges..."
-                                    required></textarea>
+                                    placeholder="Briefly describe your requirements, platform needs, or SKU volume..." required></textarea>
                             </div>
 
                             <div class="form-actions">
                                 <button type="submit" id="btnSubmitEmail" class="btn btn-primary btn-block">
-                                    <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Inquiry via
-                                        Email</span>
-                                    <span class="btn-loader hidden-loader"><i
-                                            class="fa-solid fa-circle-notch fa-spin"></i> Sending...</span>
+                                    <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Inquiry via Email</span>
                                 </button>
-                                <button type="button" id="btnSubmitWhatsapp" class="btn btn-success btn-block">
-                                    <i class="fa-brands fa-whatsapp"></i> Submit Directly to WhatsApp
+                                <button type="button" id="btnSubmitWhatsapp" class="btn btn-whatsapp-submit btn-block">
+                                    <i class="fa-brands fa-whatsapp"></i> Send Directly via WhatsApp
                                 </button>
                             </div>
 
-                            <!-- Success / Error Alerts -->
+                            <!-- Success / Error Alert Messages -->
                             <div id="formAlert" class="alert-box hidden-alert">
-                                <span class="alert-message">Form submitted successfully!</span>
+                                <span class="alert-message">Inquiry sent successfully!</span>
                                 <button type="button" class="alert-close" id="btnAlertClose">&times;</button>
                             </div>
                         </form>
@@ -745,58 +1213,101 @@
         </div>
     </section>
 
-    <!-- Setup Web3Forms Configuration Modal for Tamil -->
-    <div id="web3formsConfigModal" class="modal-overlay hidden-modal">
-        <div class="modal-card">
-            <h3><i class="fa-solid fa-envelope-circle-check text-gold"></i> Form Activation Guide</h3>
-            <p>Your inquiry contact form will send emails directly to your inbox. To activate this:</p>
-            <ol>
-                <li>Go to <a href="https://web3forms.com/" target="_blank" class="modal-link">web3forms.com</a></li>
-                <li>Enter your email: <strong>tamilarasu23offical@gmail.com</strong></li>
-                <li>You will instantly receive an Access Key in your inbox.</li>
-                <li>Paste your Access Key below to test it immediately, or edit it inside <code>index.html</code>.</li>
-            </ol>
-            <div class="modal-input-wrap">
-                <input type="text" id="tempAccessKeyInput"
-                    placeholder="Paste Access Key here (e.g. xxxx-xxxx-xxxx-xxxx)">
+    <!-- Resume Modal (ATS & Full CV Download Options) -->
+    <div id="resumeModal" class="modal-overlay hidden-modal">
+        <div class="modal-card resume-modal-card">
+            <button type="button" class="modal-close-icon" id="btnCloseResumeModal">&times;</button>
+            <div class="resume-modal-header">
+                <i class="fa-solid fa-file-pdf resume-modal-icon"></i>
+                <div>
+                    <h3>Tamilarasu S — Resume</h3>
+                    <p>Select your preferred resume format to download or view instantly</p>
+                </div>
             </div>
-            <div class="modal-buttons">
-                <button type="button" id="btnSaveKey" class="btn btn-primary">Save Access Key</button>
-                <button type="button" id="btnCloseModal" class="btn btn-secondary">I will set it manually</button>
+
+            <div class="resume-options-grid">
+                <!-- Option 1: ATS Resume -->
+                <div class="resume-option-card">
+                    <div class="resume-badge">Recommended for Recruiters</div>
+                    <h4>ATS-Optimized Resume</h4>
+                    <p>Single-column, keyword-rich ATS format tailored for automated applicant tracking systems.</p>
+                    <div class="resume-btn-group">
+                        <a href="assets/Tamilarasu_S_ATS_Resume.pdf" download="Tamilarasu_S_ATS_Resume.pdf" class="btn btn-primary btn-sm">
+                            <i class="fa-solid fa-download"></i> Download ATS PDF
+                        </a>
+                        <a href="assets/Tamilarasu_S_ATS_Resume.pdf" target="_blank" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Preview
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Option 2: Full CV -->
+                <div class="resume-option-card">
+                    <div class="resume-badge highlight">Comprehensive CV</div>
+                    <h4>Full Professional CV</h4>
+                    <p>Complete curriculum vitae detailing all 15 platforms, metrics, projects, education, and achievements.</p>
+                    <div class="resume-btn-group">
+                        <a href="assets/Tamilarasu_S_CV.pdf" download="Tamilarasu_S_CV.pdf" class="btn btn-primary btn-sm">
+                            <i class="fa-solid fa-download"></i> Download Full CV
+                        </a>
+                        <a href="assets/Tamilarasu_S_CV.pdf" target="_blank" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Preview
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
+
+    <!-- General Response Modal -->
+    <div id="formResponseModal" class="modal-overlay hidden-modal">
+        <div class="modal-card text-center">
+            <div id="modalMessage"></div>
+            <div style="margin-top: 20px;">
+                <button type="button" id="btnCloseResponseModal" class="btn btn-primary">Got it</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Pill Button -->
+    <a href="https://wa.me/919487676941?text=Hello%20Tamil,%20I%20am%20viewing%20your%20portfolio%20and%20would%20like%20to%20connect."
+        target="_blank" class="floating-whatsapp-pill" aria-label="Chat on WhatsApp" title="Quick WhatsApp Chat">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Chat with Tamil</span>
+    </a>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-info">
-                <h3>TAMILARASU S</h3>
-                <p>Marketplace Specialist & E-Commerce Executive. Streamlining catalog listings, listings accuracy, and
-                    seller account health.</p>
+                <div class="footer-logo">
+                    <span class="logo-text">TAMILARASU</span><span class="logo-dot">.S</span>
+                </div>
+                <p>E-Commerce Team Leader at Knit Kingdom, Tiruppur. Managing 15 marketplace platforms, 10,000+ bulk SKUs, 100% data accuracy, and custom AI automations.</p>
                 <div class="languages">
-                    <span><i class="fa-solid fa-language"></i> Tamil (Native)</span> | <span>English
-                        (Professional)</span>
+                    <span><i class="fa-solid fa-language"></i> Tamil (Native)</span> | <span>English (Professional)</span>
                 </div>
             </div>
+
             <div class="footer-links">
                 <h4>Quick Navigation</h4>
                 <div class="links-grid">
                     <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#marketplaces">Marketplaces</a>
-                    <a href="#services">Services</a>
-                    <a href="#experience">Experience</a>
-                    <a href="#projects">Projects</a>
+                    <a href="#about">About & Stats</a>
+                    <a href="#marketplaces">15 Marketplaces</a>
+                    <a href="#automations">AI Tools</a>
+                    <a href="#services">Freelance Services</a>
+                    <a href="#experience">Work Experience</a>
+                    <a href="#projects">Projects & Education</a>
+                    <a href="#contact">Contact Tamil</a>
                 </div>
             </div>
         </div>
+
         <div class="footer-bottom">
-            <p>&copy; 2026 Tamilarasu S. All rights reserved. | Handcrafted in Tiruppur, India</p>
+            <p>&copy; 2026 Tamilarasu S (Tamil). All rights reserved. | Handcrafted in Tiruppur, Tamil Nadu</p>
         </div>
     </footer>
-
-
 
     <!-- Custom Javascript -->
     <script src="app.js"></script>
