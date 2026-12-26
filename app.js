@@ -1,523 +1,161 @@
-/**
- * Tamilarasu S (Tamil) - Portfolio Scripts
- * Ultra-Smooth Precision Cursor, Category Filters, Modals, Parallax & Form Handlers
- */
-
-document.addEventListener('DOMContentLoaded', () => {
-
-    /* ==========================================================================
-       1. Top Scroll Progress Indicator
-       ========================================================================== */
-    const scrollProgressBar = document.getElementById('scrollProgress');
-    const updateScrollProgress = () => {
-        if (!scrollProgressBar) return;
-        const scrollTop = window.scrollY || document.documentElement.scrollTop;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-        scrollProgressBar.style.width = `${progress}%`;
-    };
-    window.addEventListener('scroll', updateScrollProgress, { passive: true });
-
-    /* ==========================================================================
-       2. Opening Intro Preloader Animation
-       ========================================================================== */
-    const preloader = document.getElementById('preloader');
-    const preloaderBar = document.getElementById('preloaderBar');
-    const preloaderNumber = document.getElementById('preloaderNumber');
-
-    if (preloader && preloaderBar && preloaderNumber) {
-        let progress = 0;
-        const preloaderInterval = setInterval(() => {
-            progress += Math.floor(Math.random() * 14) + 8;
-            if (progress >= 100) {
-                progress = 100;
-                clearInterval(preloaderInterval);
-                preloaderBar.style.width = '100%';
-                preloaderNumber.textContent = '100%';
-
-                setTimeout(() => {
-                    preloader.classList.add('loaded');
-                }, 220);
-            } else {
-                preloaderBar.style.width = `${progress}%`;
-                preloaderNumber.textContent = `${progress}%`;
-            }
-        }, 20);
-    }
-
-    /* ==========================================================================
-       3. Ultra-Crisp Precision Custom Cursor (Zero Smudge & Fluid Spring)
-       ========================================================================== */
-    const cursorDot = document.getElementById('cursorDot');
-    const cursorRing = document.getElementById('cursorRing');
-    const isTouchDevice = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
-
-    if (cursorDot && cursorRing && !isTouchDevice) {
-        let mouseX = window.innerWidth / 2;
-        let mouseY = window.innerHeight / 2;
-        let dotX = mouseX, dotY = mouseY;
-        let ringX = mouseX, ringY = mouseY;
-        let isCursorVisible = false;
-
-        window.addEventListener('mousemove', (e) => {
-            mouseX = e.clientX;
-            mouseY = e.clientY;
-
-            if (!isCursorVisible) {
-                isCursorVisible = true;
-                cursorDot.style.opacity = '1';
-                cursorRing.style.opacity = '1';
-            }
-        });
-
-        document.addEventListener('mouseleave', () => {
-            isCursorVisible = false;
-            cursorDot.style.opacity = '0';
-            cursorRing.style.opacity = '0';
-        });
-
-        document.addEventListener('mouseenter', () => {
-            isCursorVisible = true;
-            cursorDot.style.opacity = '1';
-            cursorRing.style.opacity = '1';
-        });
-
-        document.addEventListener('mousedown', () => {
-            document.body.classList.add('cursor-active');
-        });
-
-        document.addEventListener('mouseup', () => {
-            document.body.classList.remove('cursor-active');
-        });
-
-        // Fast & crisp 60fps / 120fps physics loop with ease
-        const renderCursor = () => {
-            dotX += (mouseX - dotX) * 0.55;
-            dotY += (mouseY - dotY) * 0.55;
-
-            ringX += (mouseX - ringX) * 0.2;
-            ringY += (mouseY - ringY) * 0.2;
-
-            cursorDot.style.transform = `translate3d(${dotX}px, ${dotY}px, 0)`;
-            cursorRing.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`;
-
-            requestAnimationFrame(renderCursor);
-        };
-        requestAnimationFrame(renderCursor);
-
-        // Hover effect for interactive elements with magnetic assist
-        const interactiveSelectors = 'a, button, .marketplace-card, .automation-card, .service-card, .stat-card, .skills-card, .quick-link, .floating-badge, input, select, textarea';
-        const interactiveElements = document.querySelectorAll(interactiveSelectors);
-
-        interactiveElements.forEach(el => {
-            el.addEventListener('mouseenter', () => {
-                document.body.classList.add('cursor-hover');
-            });
-            el.addEventListener('mouseleave', () => {
-                document.body.classList.remove('cursor-hover');
-            });
-        });
-    }
-
-    /* ==========================================================================
-       4. Navigation, Mobile Menu & Active Section Highlighting
-       ========================================================================== */
-    const navToggle = document.getElementById('navToggle');
-    const navMenu = document.getElementById('navMenu');
-    const navbar = document.getElementById('navbar');
-    const navLinks = document.querySelectorAll('.nav-link');
-
-    if (navToggle && navMenu) {
-        navToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            navToggle.classList.toggle('active');
-
-            const bars = navToggle.querySelectorAll('.bar');
-            if (navMenu.classList.contains('active')) {
-                bars[0].style.transform = 'rotate(-45deg) translate(-5px, 6px)';
-                bars[1].style.opacity = '0';
-                bars[2].style.transform = 'rotate(45deg) translate(-5px, -6px)';
-            } else {
-                bars[0].style.transform = 'none';
-                bars[1].style.opacity = '1';
-                bars[2].style.transform = 'none';
-            }
-        });
-    }
-
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            if (navMenu && navMenu.classList.contains('active')) {
-                navMenu.classList.remove('active');
-                if (navToggle) {
-                    navToggle.classList.remove('active');
-                    const bars = navToggle.querySelectorAll('.bar');
-                    bars[0].style.transform = 'none';
-                    bars[1].style.opacity = '1';
-                    bars[2].style.transform = 'none';
-                }
-            }
-        });
-    });
-
-    const sections = document.querySelectorAll('section[id]');
-    window.addEventListener('scroll', () => {
-        const scrollY = window.pageYOffset;
-
-        if (navbar) {
-            if (scrollY > 40) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        }
-
-        sections.forEach(current => {
-            const sectionHeight = current.offsetHeight;
-            const sectionTop = current.offsetTop - 120;
-            const sectionId = current.getAttribute('id');
-            const targetLink = document.querySelector(`.nav-menu a[href*="${sectionId}"]`);
-
-            if (targetLink && scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-                navLinks.forEach(l => l.classList.remove('active'));
-                targetLink.classList.add('active');
-            }
-        });
-    }, { passive: true });
-
-    /* ==========================================================================
-       5. Typing Text Effect
-       ========================================================================== */
-    const typedTextEl = document.querySelector('.typed-text');
-    if (typedTextEl) {
-        const phrases = [
-            "E-Commerce Team Leader",
-            "15 Marketplaces Specialist",
-            "Bulk Catalog & SKU Expert (10,000+ SKUs)",
-            "AI Automation & Chrome Extension Developer",
-            "Amazon & Myntra Ads Strategist"
-        ];
-        let phraseIdx = 0;
-        let charIdx = 0;
-        let isDeleting = false;
-        let typingSpeed = 90;
-
-        const type = () => {
-            const currentPhrase = phrases[phraseIdx];
-
-            if (isDeleting) {
-                typedTextEl.textContent = currentPhrase.substring(0, charIdx - 1);
-                charIdx--;
-                typingSpeed = 45;
-            } else {
-                typedTextEl.textContent = currentPhrase.substring(0, charIdx + 1);
-                charIdx++;
-                typingSpeed = 90;
-            }
-
-            if (!isDeleting && charIdx === currentPhrase.length) {
-                isDeleting = true;
-                typingSpeed = 1800;
-            } else if (isDeleting && charIdx === 0) {
-                isDeleting = false;
-                phraseIdx = (phraseIdx + 1) % phrases.length;
-                typingSpeed = 400;
-            }
-
-            setTimeout(type, typingSpeed);
-        };
-
-        const cursor = document.createElement('span');
-        cursor.className = 'typed-cursor';
-        cursor.textContent = '|';
-        typedTextEl.parentNode.insertBefore(cursor, typedTextEl.nextSibling);
-
-        type();
-    }
-
-    /* ==========================================================================
-       6. Stats Smooth Count-up Animation
-       ========================================================================== */
-    const statsNumbers = document.querySelectorAll('.stat-number, .stat-number-percent');
-
-    const animateCounter = (el) => {
-        const target = parseInt(el.getAttribute('data-target'), 10);
-        const duration = 1800;
-        const startTime = performance.now();
-
-        const updateCount = (currentTime) => {
-            const elapsed = currentTime - startTime;
-            const progress = Math.min(elapsed / duration, 1);
-            const easeOutProgress = 1 - Math.pow(1 - progress, 3);
-            const currentVal = Math.floor(easeOutProgress * target);
-
-            el.textContent = currentVal.toLocaleString();
-
-            if (progress < 1) {
-                requestAnimationFrame(updateCount);
-            } else {
-                el.textContent = target.toLocaleString();
-            }
-        };
-
-        requestAnimationFrame(updateCount);
-    };
-
-    const statsObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                animateCounter(entry.target);
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.4 });
-
-    statsNumbers.forEach(num => statsObserver.observe(num));
-
-    /* ==========================================================================
-       7. Marketplace Category Filter Tabs (Zero Layout Distortions)
-       ========================================================================== */
-    const mpFilterButtons = document.querySelectorAll('.mp-filter-btn');
-    const mpCards = document.querySelectorAll('#marketplacesGrid .marketplace-card');
-
-    if (mpFilterButtons.length && mpCards.length) {
-        mpFilterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                mpFilterButtons.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                const filter = btn.getAttribute('data-filter');
-
-                mpCards.forEach(card => {
-                    const cardCategory = card.getAttribute('data-category');
-                    if (filter === 'all' || cardCategory === filter) {
-                        card.classList.remove('filter-hide');
-                    } else {
-                        card.classList.add('filter-hide');
-                    }
-                });
-            });
-        });
-    }
-
-    /* ==========================================================================
-       8. Resume Download / Preview Modal
-       ========================================================================== */
-    const resumeModal = document.getElementById('resumeModal');
-    const btnNavResume = document.getElementById('btnNavResume');
-    const btnHeroResume = document.getElementById('btnHeroResume');
-    const btnCloseResumeModal = document.getElementById('btnCloseResumeModal');
-
-    const openResumeModal = () => {
-        if (!resumeModal) return;
-        resumeModal.classList.remove('hidden-modal');
-        resumeModal.classList.add('active');
-    };
-
-    const closeResumeModal = () => {
-        if (!resumeModal) return;
-        resumeModal.classList.remove('active');
-        setTimeout(() => {
-            resumeModal.classList.add('hidden-modal');
-        }, 200);
-    };
-
-    if (btnNavResume) btnNavResume.addEventListener('click', openResumeModal);
-    if (btnHeroResume) btnHeroResume.addEventListener('click', openResumeModal);
-    if (btnCloseResumeModal) btnCloseResumeModal.addEventListener('click', closeResumeModal);
-
-    if (resumeModal) {
-        resumeModal.addEventListener('click', (e) => {
-            if (e.target === resumeModal) closeResumeModal();
-        });
-    }
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-            closeResumeModal();
-            const formResponseModal = document.getElementById('formResponseModal');
-            if (formResponseModal) {
-                formResponseModal.classList.add('hidden-modal');
-                formResponseModal.classList.remove('active');
-            }
-        }
-    });
-
-    /* ==========================================================================
-       9. Scroll Reveal Animations
-       ========================================================================== */
-    const revealTargets = document.querySelectorAll(
-        '.automation-card, .marketplace-card, .service-card, .timeline-item, ' +
-        '.skills-card, .education-details-card, .academic-project-card, ' +
-        '.stat-card, .executive-summary-card, .contact-info, .contact-form-container'
-    );
-
-    revealTargets.forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(24px)';
-        el.style.transition = 'opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
-    });
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.12 });
-
-    revealTargets.forEach(el => revealObserver.observe(el));
-
-    /* ==========================================================================
-       10. 3D Card Hover Tilt Effect
-       ========================================================================== */
-    const tiltCards = document.querySelectorAll('.automation-card, .marketplace-card, .service-card, .stat-card');
-    tiltCards.forEach(card => {
-        card.addEventListener('mousemove', (e) => {
-            const rect = card.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
-            const rotateX = ((y - centerY) / centerY) * -4;
-            const rotateY = ((x - centerX) / centerX) * 4;
-            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
-        });
-
-        card.addEventListener('mouseleave', () => {
-            card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
-        });
-    });
-
-    /* ==========================================================================
-       11. Button Click Ripple Animation Effect
-       ========================================================================== */
-    const rippleButtons = document.querySelectorAll('.btn, .social-btn, .quick-link, .mp-filter-btn');
-    rippleButtons.forEach(button => {
-        button.addEventListener('click', function (e) {
-            const rect = this.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            const ripple = document.createElement('span');
-            ripple.className = 'click-ripple';
-            ripple.style.left = `${x}px`;
-            ripple.style.top = `${y}px`;
-            this.appendChild(ripple);
-            setTimeout(() => ripple.remove(), 600);
-        });
-    });
-
-    /* ==========================================================================
-       12. Contact Form Submission (Web3Forms Email & WhatsApp Direct)
-       ========================================================================== */
-    const contactForm = document.getElementById('portfolioContactForm');
-    const btnSubmitWhatsapp = document.getElementById('btnSubmitWhatsapp');
-    const formResponseModal = document.getElementById('formResponseModal');
-    const modalMessage = document.getElementById('modalMessage');
-    const btnCloseResponseModal = document.getElementById('btnCloseResponseModal');
-    const formAlert = document.getElementById('formAlert');
-    const btnAlertClose = document.getElementById('btnAlertClose');
-
-    if (btnCloseResponseModal && formResponseModal) {
-        btnCloseResponseModal.addEventListener('click', () => {
-            formResponseModal.classList.add('hidden-modal');
-            formResponseModal.classList.remove('active');
-        });
-    }
-
-    if (btnAlertClose && formAlert) {
-        btnAlertClose.addEventListener('click', () => {
-            formAlert.classList.add('hidden-alert');
-        });
-    }
-
-    if (btnSubmitWhatsapp && contactForm) {
-        btnSubmitWhatsapp.addEventListener('click', () => {
-            const name = document.getElementById('formName').value.trim();
-            const email = document.getElementById('formEmail').value.trim();
-            const phone = document.getElementById('formPhone').value.trim();
-            const service = document.getElementById('formService').value;
-            const message = document.getElementById('formMessage').value.trim();
-
-            if (!name) {
-                alert('Please enter your name.');
-                document.getElementById('formName').focus();
-                return;
-            }
-
-            let text = `*New Inquiry for Tamilarasu S*\n`;
-            text += `--------------------------------\n`;
-            text += `*Name:* ${name}\n`;
-            if (email) text += `*Email:* ${email}\n`;
-            if (phone) text += `*Phone:* ${phone}\n`;
-            text += `*Service:* ${service}\n`;
-            if (message) text += `*Message:* ${message}\n`;
-
-            const encoded = encodeURIComponent(text);
-            const waUrl = `https://wa.me/919487676941?text=${encoded}`;
-            window.open(waUrl, '_blank');
-        });
-    }
-
-    if (contactForm) {
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            const submitBtn = document.getElementById('btnSubmitEmail');
-            const originalContent = submitBtn.innerHTML;
-
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending message...';
-
-            const formData = new FormData(contactForm);
-
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                body: formData
-            })
-                .then(async (response) => {
-                    let json = await response.json();
-                    if (response.status === 200) {
-                        if (formResponseModal && modalMessage) {
-                            modalMessage.innerHTML = `
-                                <i class="fa-solid fa-circle-check text-green" style="font-size: 46px; margin-bottom: 15px; color: #315f4e;"></i><br>
-                                <h3 style="margin-bottom: 8px;">Inquiry Sent Successfully!</h3>
-                                <p style="font-size: 14px; color: #555e56;">Thank you for getting in touch. Tamilarasu has received your inquiry and will respond within 24 hours.</p>
-                            `;
-                            formResponseModal.classList.remove('hidden-modal');
-                            formResponseModal.classList.add('active');
-                        }
-                        contactForm.reset();
-                    } else {
-                        if (formResponseModal && modalMessage) {
-                            modalMessage.innerHTML = `
-                                <i class="fa-solid fa-triangle-exclamation text-danger" style="font-size: 46px; margin-bottom: 15px; color: #ef4444;"></i><br>
-                                <h3 style="margin-bottom: 8px;">Notice</h3>
-                                <p style="font-size: 14px; color: #555e56;">${json.message || 'Please check your inputs and try again, or connect directly on WhatsApp.'}</p>
-                            `;
-                            formResponseModal.classList.remove('hidden-modal');
-                            formResponseModal.classList.add('active');
-                        }
-                    }
-                })
-                .catch(() => {
-                    if (formResponseModal && modalMessage) {
-                        modalMessage.innerHTML = `
-                            <i class="fa-solid fa-circle-info" style="font-size: 46px; margin-bottom: 15px; color: #315f4e;"></i><br>
-                            <h3 style="margin-bottom: 8px;">Direct Connection</h3>
-                            <p style="font-size: 14px; color: #555e56;">You can also chat directly with Tamilarasu on WhatsApp (+91 9487676941) or email tamilarasuofficials@gmail.com.</p>
-                        `;
-                        formResponseModal.classList.remove('hidden-modal');
-                        formResponseModal.classList.add('active');
-                    }
-                })
-                .finally(() => {
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalContent;
-                });
-        });
-    }
-
+{
+const $ = id => document.getElementById(id);
+const all = s => [...document.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Mobile menu
+const setMenu = open => { $('menu').classList.toggle('open', open); $('burger').setAttribute('aria-expanded', open); };
+$('burger').addEventListener('click', () => setMenu(!$('menu').classList.contains('open')));
+$('menu').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// Role line in the hero
+const roles = [...$('roll').children];
+let role = 0;
+if (!calm) setInterval(() => {
+  const old = roles[role];
+  role = (role + 1) % roles.length;
+  old.className = 'off';
+  roles[role].className = 'on';
+  setTimeout(() => { if (old.className === 'off') { old.style.transition = 'none'; old.className = ''; old.offsetWidth; old.style.transition = ''; } }, 700);
+}, 2800);
+
+// Progress bar, current menu item and the experience line
+const links = all('.menu a:not(.btn)');
+const parts = links.map(a => document.querySelector(a.getAttribute('href')));
+const time = $('time'), line = time.querySelector('u'), jobs = all('.job');
+let due = false;
+const onScroll = () => {
+  due = false;
+  const h = document.documentElement, view = innerHeight;
+  $('bar').style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - view)})`;
+  $('nav').classList.toggle('on', h.scrollTop > 20);
+  let now = -1;
+  parts.forEach((p, i) => { if (p.getBoundingClientRect().top < view * 0.4) now = i; });
+  if ($('contact').getBoundingClientRect().top < view * 0.4) now = -1;
+  links.forEach((a, i) => a.classList.toggle('on', i === now));
+  const r = time.getBoundingClientRect();
+  line.style.transform = `scaleY(${calm ? 1 : Math.min(1, Math.max(0, (view * 0.65 - r.top) / r.height))})`;
+  jobs.forEach(j => j.classList.toggle('hit', calm || j.getBoundingClientRect().top < view * 0.65));
+};
+addEventListener('scroll', () => { if (!due) { due = true; requestAnimationFrame(onScroll); } }, { passive: true });
+addEventListener('resize', onScroll);
+onScroll();
+
+// Numbers count up once
+const count = el => {
+  const to = +el.dataset.n, end = el.dataset.s || '', t0 = performance.now();
+  const step = t => {
+    const k = Math.min(1, (t - t0) / 1400);
+    el.textContent = Math.round(to * (1 - (1 - k) ** 3)) + end;
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+
+// Show things as they scroll into view
+const seen = new IntersectionObserver(list => list.forEach(e => {
+  if (!e.isIntersecting) return;
+  seen.unobserve(e.target);
+  e.target.classList.add('see');
+  if (!calm) e.target.querySelectorAll('[data-n]').forEach(count);
+}), { threshold: 0.12 });
+all('.rv').forEach(el => seen.observe(el));
+const flow = new IntersectionObserver(list => { if (list[0].isIntersecting) { $('steps').classList.add('go'); flow.disconnect(); } }, { threshold: 0.25 });
+flow.observe($('steps'));
+
+// Marketplace filter: cards slide to their new place
+const cards = [...$('mk').children];
+$('filters').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  [...$('filters').children].forEach(x => x.setAttribute('aria-pressed', x === b));
+  const before = new Map(cards.filter(c => !c.hidden).map(c => [c, c.getBoundingClientRect()]));
+  cards.forEach(c => { c.classList.add('see'); c.hidden = b.dataset.f !== 'all' && c.dataset.k !== b.dataset.f; });
+  if (calm) return;
+  cards.filter(c => !c.hidden).forEach(c => {
+    const a = before.get(c), z = c.getBoundingClientRect();
+    c.animate(a ? [{ transform: `translate(${a.left - z.left}px,${a.top - z.top}px)` }, { transform: 'none' }]
+                : [{ opacity: 0, transform: 'scale(.85)' }, { opacity: 1, transform: 'none' }],
+      { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });
+  });
 });
+
+// Contact form: one button sends email through Web3Forms, the other opens WhatsApp
+const PHONE = '919487676941';
+const form = $('form'), say = $('say');
+const waLink = () => {
+  const d = new FormData(form), row = (n, v) => v ? `${n}: ${v}\n` : '';
+  return `https://wa.me/${PHONE}?text=` + encodeURIComponent(
+    `Hi Tamilarasu, I am ${d.get('name')}.\n` + row('Topic', d.get('topic')) + row('Email', d.get('email')) + row('Phone', d.get('phone')) + `\n${d.get('message')}`);
+};
+const tell = (text, bad, links = []) => {
+  say.className = bad ? 'w bad' : 'w'; say.textContent = text;
+  if (!links.length) return;
+  const row = document.createElement('span');
+  links.forEach(([name, url]) => {
+    const a = document.createElement('a');
+    a.href = url; a.textContent = name;
+    if (url.startsWith('https')) { a.target = '_blank'; a.rel = 'noopener'; }
+    row.append(a);
+  });
+  say.append(row);
+};
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (form.dataset.preview) return tell('Preview only: the message is sent directly by email on the live website.');
+  const btn = $('send'), text = btn.querySelector('span'), old = text.textContent;
+  btn.disabled = true; text.textContent = 'Sending'; say.textContent = '';
+  let why = 'Could not reach the email service. Check your internet or ad blocker.';
+  try {
+    const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+    const reply = await r.json().catch(() => ({}));
+    if (!r.ok || reply.success === false) { why = reply.message ? `The email service said: ${reply.message}.` : 'The email service did not accept the message.'; throw 0; }
+    form.reset(); tell('Email sent. I will reply soon.');
+  } catch {
+    tell(`The email was not sent. ${why} Please try again.`, true);
+  }
+  btn.disabled = false; text.textContent = old;
+});
+$('wa').addEventListener('click', () => {
+  if (!$('fName').reportValidity() || !$('fMsg').reportValidity()) return;
+  const url = waLink();
+  try { window.open(url, '_blank', 'noopener'); } catch {}
+  tell('Press send in WhatsApp to finish. If it did not open, use this:', false, [['Open WhatsApp', url]]);
+});
+
+// Opening screen: counts to 100, then slides up. Starts only when the page is loaded and visible. A click skips it
+const root = document.documentElement, opening = $('open');
+let opened = false;
+const enter = quick => {
+  if (opened) return;
+  opened = true;
+  root.classList.remove('lock'); root.classList.add('ready');
+  if (quick) return opening.remove();
+  opening.classList.add('out');
+  setTimeout(() => opening.remove(), 900);
+};
+if (calm) enter(true);
+else {
+  root.classList.add('lock');
+  opening.addEventListener('click', () => enter(true));
+  let started = false;
+  const play = () => {
+    if (started || opened || document.hidden) return;
+    started = true;
+    const t0 = performance.now(), LONG = 1800;
+    const step = t => {
+      if (opened) return;
+      const k = Math.min(1, Math.max(0, (t - t0) / LONG)), v = k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2;
+      $('fill').style.width = v * 100 + '%';
+      $('pct').textContent = Math.round(v * 100) + '%';
+      if (k < 1) return requestAnimationFrame(step);
+      setTimeout(enter, 250);
+    };
+    requestAnimationFrame(step);
+  };
+  const soon = () => setTimeout(play, 350);
+  if (document.readyState === 'complete') soon(); else { addEventListener('load', soon); setTimeout(play, 3000); }
+  document.addEventListener('visibilitychange', play);
+}
+}
